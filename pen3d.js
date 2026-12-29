@@ -77,7 +77,8 @@
 
   class Pen3D {
     constructor(canvas, model) {
-      const gl = this.gl = canvas.getContext('webgl2', { antialias: true, alpha: true, premultipliedAlpha: true, powerPreference: 'low-power' }); if (!gl) throw new Error('no WebGL 2'); this.cv = canvas;
+      const gl = this.gl = canvas.getContext('webgl2', { antialias: true, alpha: true, premultipliedAlpha: true, powerPreference: 'low-power', failIfMajorPerformanceCaveat: true }); if (!gl) throw new Error('no WebGL 2'); this.cv = canvas;
+      const x = gl.getExtension('WEBGL_debug_renderer_info'); if (x && /swiftshader|llvmpipe|software|basic render/i.test(gl.getParameter(x.UNMASKED_RENDERER_WEBGL))) throw new Error('3D is only imitated here');   // PlainPen is faster than that
       const make = (t, s) => { const x = gl.createShader(t); gl.shaderSource(x, HEAD + s); gl.compileShader(x); if (!gl.getShaderParameter(x, gl.COMPILE_STATUS)) throw new Error(gl.getShaderInfoLog(x)); return x; };
       this.pr = {}; for (const k in SRC) { const p = gl.createProgram(); gl.attachShader(p, make(gl.VERTEX_SHADER, SRC[k][0])); gl.attachShader(p, make(gl.FRAGMENT_SHADER, SRC[k][1])); gl.linkProgram(p); if (!gl.getProgramParameter(p, gl.LINK_STATUS)) throw new Error(gl.getProgramInfoLog(p)); const u = {}; for (let i = 0; i < gl.getProgramParameter(p, gl.ACTIVE_UNIFORMS); i++) { const n = gl.getActiveUniform(p, i).name.replace('[0]', ''); u[n] = gl.getUniformLocation(p, n); } this.pr[k] = { p, u }; }
       this.sets = []; if (model) this.load(model);

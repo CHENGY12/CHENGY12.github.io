@@ -35,7 +35,7 @@
     }
     measure() {
       const r = this.el.getBoundingClientRect(), phone = innerWidth < 700; this.W = r.width; this.X = this.links.map(a => { const b = a.getBoundingClientRect(); return b.left - r.left + b.width / 2; });
-      this.K = phone ? clamp((this.X[1] - this.X[0]) / 118, .5, .7) : .86; const top = phone ? 35 : 11, label = phone ? 31 : 39; this.tall = round(top + (phone ? 79 : 89) * this.K); this.low = round(9 + 89 * this.K * .56);
+      this.K = phone ? clamp((this.X[1] - this.X[0]) / 118, .5, .7) : .86; const top = phone ? 35 : 11, label = phone ? 35 : 45; this.tall = round(top + (phone ? 79 : 89) * this.K); this.low = round(9 + 89 * this.K * .56);
       const root = document.documentElement.style; root.setProperty('--head', this.tall + label + 'px'); root.setProperty('--slim', this.low + label + 'px'); this.draw();
     }
     set small(s) { if (abs(s - this.slim) < .001) return; this.slim = s; this.draw(); }

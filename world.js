@@ -1,8 +1,8 @@
 /* The small world on the home page. Sun, wind and rain are causes; everything else follows from them. */
 (function () {
   'use strict';
-  const { M4, Model, Pen3D } = window.Solid, { clamp, mix } = window.Kit, { sin, cos, PI, abs, max, min, exp, hypot, atan2 } = Math, { move, rx, ry, rz, size, chain } = M4;
-  const PART = { ground: 0, rotor: 1, tree0: 2, tree1: 3, tree2: 4, tree3: 5, pond: 6, boat: 7, cloud: 8, flag: 9, lamp: 10, mill: 11, house: 12, free: 13 }, MAT = { window: 1, bulb: 2, water: 4, cloud: 5 };
+  const { M4, Model, Pen3D, PlainPen } = window.Solid, { clamp, mix } = window.Kit, { sin, cos, PI, abs, max, min, exp, hypot, atan2 } = Math, { move, rx, ry, rz, size, chain } = M4;
+  const PART = { ground: 0, rotor: 1, tree0: 2, tree1: 3, tree2: 4, tree3: 5, pond: 6, boat: 7, cloud: 8, flag: 9, lamp: 10, mill: 11, house: 12, free: 13 }, MAT = { window: 1, bulb: 2, water: 4, cloud: 5, sheet: 6 };   // a sheet is seen from both sides
   const HILL = [-2.25, -1.55], TOP = .72, HUB = [HILL[0] + .16, TOP + 2.02, HILL[1] + .47], FACE = .34, POLE = [-.42, -3.55], LAMP = [-.35, 1.15], POND = [2.15, 2.1], HOUSE = [2, -1.7], TREES = [[-3.25, 1.9, 1], [-2.05, 3.2, .8], [4.2, .1, .92], [-4.35, -.35, .78]], CLOUD = [2.55, 4.85, 1.1];
   const BULB = [LAMP[0] + .46, 1.86, LAMP[1]];
 
@@ -20,11 +20,11 @@
     m.box(.2, .62, .2, { ...p, m: M4.mul(h, move(.5, 1.12, -.25)) }); m.sheet([[-.5, 0, .605], [-.16, 0, .605], [-.16, .6, .605], [-.5, .6, .605]], { ...p, w: .8 }); m.ball(.022, { ...p, n: 8, k: 6, m: M4.mul(h, move(-.22, .3, .62)), lines: false });
     { const x = .12, y = .34, s = .37; m.sheet([[x, y, .605], [x + .5, y, .605], [x + .5, y + s, .605], [x, y + s, .605]], { ...p, mat: MAT.window, w: .8 }); m.lines([[[x + .25, y, .612], [x + .25, y + s, .612]], [[x, y + s / 2, .612], [x + .5, y + s / 2, .612]]], { ...p, w: .6 }); }
     m.sheet([[.855, .34, .2], [.855, .34, -.2], [.855, .7, -.2], [.855, .7, .2]], { ...p, mat: MAT.window, w: .8 }); m.lines([[[.862, .34, 0], [.862, .7, 0]]], { ...p, w: .6 });
-    const l = { part: PART.lamp }, at = move(LAMP[0], 0, LAMP[1]); m.tube(.15, .12, .1, { ...l, m: at, n: 22 }); m.tube(.042, .036, 2.2, { ...l, m: at, n: 14 }); m.box(.48, .04, .04, { ...l, m: M4.mul(at, move(.23, 2.16, 0)), w: .8 }); m.tube(.32, .06, .2, { ...l, n: 30, bottom: false, mat: MAT.cloud, m: M4.mul(at, move(.46, 1.98, 0)) }); m.ball(.15, { ...l, n: 22, k: 14, mat: MAT.bulb, m: move(...BULB) });
+    const l = { part: PART.lamp }, at = move(LAMP[0], 0, LAMP[1]); m.tube(.15, .12, .1, { ...l, m: at, n: 22 }); m.tube(.042, .036, 2.2, { ...l, m: at, n: 14 }); m.box(.48, .04, .04, { ...l, m: M4.mul(at, move(.23, 2.16, 0)), w: .8 }); m.tube(.32, .06, .2, { ...l, n: 30, mat: MAT.cloud, m: M4.mul(at, move(.46, 1.98, 0)) }); m.ball(.15, { ...l, n: 22, k: 14, mat: MAT.bulb, m: move(...BULB) });
     m.tube(.04, .03, 2.45, { part: PART.flag, n: 12, m: move(POLE[0], 0, POLE[1]) }); m.ball(.06, { part: PART.flag, n: 14, k: 10, m: move(POLE[0], 2.48, POLE[1]) });
     TREES.forEach(([x, z, s], i) => { const q = { part: PART.tree0 + i }; m.tube(.055, .04, .75, { ...q, n: 12, m: size(s) }); m.ball(.58, { ...q, m: chain(size(s), move(0, 1.22, 0), size(1, 1.18, 1)) }); });
     m.sheet([...Array(80).keys()].map(i => [cos(i * PI / 40) * 1.18, .02, -sin(i * PI / 40) * .97]), { part: PART.pond, mat: MAT.water, w: 1.1 }); m.lines([[[-.5, .024, .1], [-.2, .024, .1]], [[.25, .024, -.28], [.62, .024, -.28]], [[.1, .024, .45], [.32, .024, .45]]], { part: PART.pond, w: .7 });
-    const b = { part: PART.boat, m: size(1.55) }; m.add([[-.36, .16, 0], [.36, .16, 0], [0, .14, .15], [0, .14, -.15], [-.18, 0, 0], [.18, 0, 0], [0, .46, 0], [-.15, .13, 0], [.15, .13, 0]], [[0, 4, 5, 1, 2], [1, 5, 4, 0, 3], [7, 8, 6], [8, 7, 6]], b);
+    const b = { part: PART.boat, mat: MAT.sheet, m: size(1.55) }; m.add([[-.36, .16, 0], [.36, .16, 0], [0, .14, .15], [0, .14, -.15], [-.18, 0, 0], [.18, 0, 0], [0, .46, 0], [-.15, .13, 0], [.15, .13, 0]], [[0, 4, 5, 1, 2], [1, 5, 4, 0, 3], [7, 8, 6], [8, 7, 6]], b);
     [[0, 0, 0, .62], [.62, -.1, .1, .46], [-.62, -.08, .05, .5], [.25, .28, -.1, .46], [-.28, .22, .1, .4], [.98, -.17, .06, .34], [-1.03, -.18, .04, .33]].forEach(([x, y, z, r]) => m.ball(r, { part: PART.cloud, mat: MAT.cloud, n: 40, m: move(x, y, z) }));
     const path = []; for (let i = 0; i <= 16; i++) { const u = i / 16; path.push([mix(HOUSE[0] - .5, LAMP[0] + .75, u) + sin(u * PI) * .12, .012, mix(HOUSE[1] + .72, 4.6, u)]); } m.lines([path.map(([x, y, z]) => [x - .17, y, z]), path.map(([x, y, z]) => [x + .17, y, z])], { w: .7 });
     [[.75, -3.3], [3.8, -2.5], [-1.35, 1.3], [4.25, 1.5], [-3.4, .2], [2.2, 4.1], [-.2, -1.5], [-.9, 4.35]].forEach(([x, z]) => m.lines([[[x - .1, .15, z], [x - .03, 0, z], [x, .2, z], [x + .03, 0, z], [x + .11, .14, z]]], { w: .7 }));
@@ -33,8 +33,8 @@
 
   /* the ring around the world is the sun's path: 0 is sunrise on the left, .25 noon, .5 sunset, .75 midnight */
   window.World = class {
-    constructor(box, { onchange, onfail } = {}) {
-      this.box = box; this.onchange = onchange; this.onfail = onfail; this.tries = 0; this.set = { sun: .16, wind: .55, rain: 0 }; this.az = -.16; this.vaz = 0; this.t = 0; this.graph = 0; this.wantGraph = 0;
+    constructor(box, { onchange } = {}) {
+      this.box = box; this.onchange = onchange; this.set = { sun: .16, wind: .55, rain: 0 }; this.az = -.16; this.vaz = 0; this.t = 0; this.graph = 0; this.wantGraph = 0;
       this.st = { sun: .16, wind: .55, rain: 0, omega: 0, turn: .5, lamp: 0, flag: .55, trees: .55, pond: 0, drift: 0, fall: 0 }; this.hot = false; this.glow = 0;
       const NS = 'http://www.w3.org/2000/svg', el = (t, a, to) => { const e = document.createElementNS(NS, t); for (const k in a) e.setAttribute(k, a[k]); to?.append(e); return e; }; this.el = el;
       box.innerHTML = '<svg class="sky" aria-hidden="true"></svg><canvas class="land"></canvas><svg class="over" aria-hidden="true"></svg>'; [this.sky, this.cv, this.over] = box.children;
@@ -43,17 +43,14 @@
       this.dome = el('circle', { r: 100 }, this.sky); const inside = el('g', { 'clip-path': 'url(#dome)' }, this.sky); this.halo = el('circle', { r: 62, fill: 'url(#glow)' }, inside); this.stars = el('g', { fill: '#fff' }, inside); let s = 7; const rnd = () => (s = (s * 16807) % 2147483647) / 2147483647; for (let i = 0; i < 70; i++) { const a = rnd() * 2 * PI, r = Math.sqrt(rnd()) * 97; el('circle', { cx: (cos(a) * r).toFixed(1), cy: (sin(a) * r).toFixed(1), r: (.18 + rnd() * .42).toFixed(2) }, this.stars); }
       this.ring = el('circle', { r: 100, fill: 'none' }, this.sky); this.moon = el('g', { class: 'moon' }, this.sky); el('circle', { r: 4.6 }, this.moon); el('path', { d: 'M-1.9-1.9a1.1 1.1 0 1 0 .01 0M1.5 1.6a.8 .8 0 1 0 .01 0M1.3-2.3a.5 .5 0 1 0 .01 0' }, this.moon); this.orb = el('g', { class: 'orb' }, this.sky); el('circle', { r: 5.6 }, this.orb); this.rays = el('path', { d: [...Array(12).keys()].map(i => { const a = i * PI / 6; return `M${cos(a) * 7.8} ${sin(a) * 7.8}L${cos(a) * 10} ${sin(a) * 10}`; }).join('') }, this.orb);
       this.look(); this.measure(); new ResizeObserver(() => this.measure()).observe(box);
-      this.seen = true; new IntersectionObserver(e => { this.seen = e[0].isIntersecting; this.wake(); }).observe(box); document.addEventListener('visibilitychange', () => this.wake());
+      this.seen = true; new IntersectionObserver(e => { this.seen = e.at(-1).isIntersecting; this.wake(); }).observe(box); document.addEventListener('visibilitychange', () => this.wake());
       this.hands(); if (this.w) { this.step(0); this.draw(); } this.wake();
     }
-    /* A browser may take the 3D context back, for instance when many tabs hold one. A still picture stands in, and a fresh canvas takes over while the world is on screen. */
-    stage() {
-      const cv = document.createElement('canvas'); cv.className = 'land'; this.pen = new Pen3D(cv, build()); this.live = this.pen.load(new Model(), true); this.cv.replaceWith(cv); this.cv = cv;
-      cv.addEventListener('webglcontextlost', () => { this.lost = true; this.box.classList.add('still'); this.wake(); });
-    }
-    back() {
-      if (this.timer || this.dead) return;
-      this.timer = setTimeout(() => { this.timer = 0; if (!this.seen || document.hidden) return; try { if (++this.tries > 6) throw new Error('the 3D context keeps going away'); this.stage(); this.lost = false; this.box.classList.remove('still'); this.wake(); } catch (e) { this.dead = true; this.onfail?.(); } }, 300);
+    /* A browser may refuse 3D graphics, or take them back later. The same world is then drawn on a plain canvas. */
+    stage(plain) {
+      const cv = document.createElement('canvas'); cv.className = 'land'; let pen;
+      if (plain) pen = new PlainPen(cv, build()); else try { pen = new Pen3D(cv, build()); cv.addEventListener('webglcontextlost', () => { this.stage(true); this.wake(); }, { once: true }); } catch (e) { return this.stage(true); }
+      this.pen = pen; this.live = pen.load(new Model(), true); this.cv.replaceWith(cv); this.cv = cv;
     }
     look() {
       const c = getComputedStyle(this.box), g = n => { const v = c.getPropertyValue(n).trim().replace('#', ''); return [0, 2, 4].map(i => parseInt(v.slice(i, i + 2), 16) / 255); }; this.c = { cPaper: g('--w-paper'), cSide: g('--w-side'), cShade: g('--w-shade'), cWater: g('--w-water'), nTop: g('--w-ntop'), nSide: g('--w-nside'), cMark: g('--tint') }; this.ink = [g('--ink'), g('--w-nink')]; this.air = ['--w-sky', '--w-dusk', '--w-night', '--w-half'].map(g); this.half = ['--w-htop', '--w-hside'].map(g);
@@ -67,8 +64,8 @@
       const up = e => { if (!g) return; const q = g; g = null; if (!q.sun && !q.moved && q.cloud) this.change('rain', this.set.rain > .1 ? 0 : 1); }; b.addEventListener('pointerup', up); b.addEventListener('pointercancel', () => g = null); b.addEventListener('pointerleave', () => { if (this.hot) { this.hot = false; this.wake(); } });
     }
     toSun([x, y]) { this.rise = false; this.change('sun', ((atan2(-y, -x) / (2 * PI)) % 1 + 1) % 1); }
-    change(k, v) { const o = this.set[k]; this.set[k] = v; if (!this.sent || this.sent !== k || performance.now() - this.when > 1500 || abs(o - v) > .3) { this.sent = k; this.when = performance.now(); this.send(k); } this.wake(); this.onchange?.(this, k); }
-    wake() { if (this.raf || !this.seen || document.hidden || !this.w) return; if (this.lost) return this.back(); let last = performance.now(); const f = t => { this.raf = 0; const dt = min(.05, (t - last) / 1000); last = t; if (this.lost) return this.back(); const live = this.step(dt); this.draw(); if (live && this.seen && !document.hidden) this.raf = requestAnimationFrame(f); }; this.raf = requestAnimationFrame(f); }
+    change(k, v) { const o = this.set[k]; this.set[k] = v; this.seen = true; if (!this.sent || this.sent !== k || performance.now() - this.when > 1500 || abs(o - v) > .3) { this.sent = k; this.when = performance.now(); this.send(k); } this.wake(); this.onchange?.(this, k); }
+    wake() { if (this.raf || !this.seen || document.hidden || !this.w) return; let last = performance.now(); const f = t => { if (t - last < this.pen.rest) { this.raf = requestAnimationFrame(f); return; } this.raf = 0; const dt = min(.05, (t - last) / 1000); last = t; const live = this.step(dt); this.draw(); if (live && this.seen && !document.hidden) this.raf = requestAnimationFrame(f); }; this.raf = requestAnimationFrame(f); }
     step(dt) {
       const s = this.st, w = this.set, near = (k, to, r) => { const d = to - s[k]; s[k] += d * (this.calm ? 1 : 1 - exp(-dt * r)); return abs(d) > .002; }; let go = false; this.t += this.calm ? 0 : dt;
       let d = w.sun - s.sun; d -= Math.round(d); s.sun = ((s.sun + d * (this.calm ? 1 : 1 - exp(-dt * (this.rise ? 1.7 : 14)))) % 1 + 1) % 1; if (abs(d) > .0005) go = true;
@@ -93,7 +90,7 @@
     moving() {                                                             // what changes shape every frame: flag, cable, rain, wind
       const m = new Model(), s = this.st, t = this.t, W = s.wind, n = 9, k = 4, V = [], F = [], f = s.flag, q = { part: PART.free };
       for (let i = 0; i <= n; i++) for (let j = 0; j <= k; j++) { const u = i / n, v = j / k, droop = 1 - clamp(f * 1.8), z = sin(u * 6.5 - t * (3 + f * 7) + v * .7) * .13 * u * f; V.push([POLE[0] + .03 + u * mix(1.12, .2, droop), 2.36 - v * .64 - u * u * droop * .66 - u * .1 * (1 - f) + sin(u * 5 - t * 6) * .02 * u * f, POLE[1] + z + droop * sin(u * 9) * .07]); }
-      const id = (i, j) => i * (k + 1) + j; for (let i = 0; i < n; i++) for (let j = 0; j < k; j++) F.push([id(i, j), id(i, j + 1), id(i + 1, j + 1), id(i + 1, j)]); m.add(V, F, { ...q, smooth: true, crease: 80, lines: false });
+      const id = (i, j) => i * (k + 1) + j; for (let i = 0; i < n; i++) for (let j = 0; j < k; j++) F.push([id(i, j), id(i, j + 1), id(i + 1, j + 1), id(i + 1, j)]); m.add(V, F, { ...q, mat: MAT.sheet, smooth: true, crease: 80, lines: false });
       const rim = []; for (let i = 0; i <= n; i++) rim.push(V[id(i, 0)]); for (let j = 1; j <= k; j++) rim.push(V[id(n, j)]); for (let i = n - 1; i >= 0; i--) rim.push(V[id(i, k)]); for (let j = k - 1; j >= 0; j--) rim.push(V[id(0, j)]); m.lines([rim], { w: 1.1 });
       const wire = (a, b, sag) => { const l = []; for (let i = 0; i <= 14; i++) { const u = i / 14; l.push([mix(a[0], b[0], u), mix(a[1], b[1], u) - sin(u * PI) * sag, mix(a[2], b[2], u) + sin(t * 1.6 + u * 3) * .03 * W * sin(u * PI)]); } return l; }; m.lines([wire([HILL[0] + .3, TOP + 1.5, HILL[1] + .2], [LAMP[0], 2.2, LAMP[1]], .5), wire([LAMP[0], 2.2, LAMP[1]], [HOUSE[0] - .75, 1.05, HOUSE[1] + .55], .32)], { w: .7 });
       for (let i = 0; i < 4; i++) { const v = (this.blow * .16 + i * .27) % 1, h = [5.2, 4.25, 5.7, 3.35][i], z = [-1.2, -2.6, -.4, -3.4][i], y = (h - .86) * cos(.5) - z * sin(.5), room = Math.sqrt(max(0, 31 - y * y)), len = [2.4, 1.7, 1.7, 1.5][i] * clamp(W * 2) * min(1, sin(v * PI) * 1.4), x = mix(-room, room - .5, v) - len * v, l = []; if (len < .15) continue;
