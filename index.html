@@ -1,1657 +1,276 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
-    <meta name="description" content="" />
-    <meta name="author" content="" />
-    <link href="https://fonts.googleapis.com/css?family=Lato:100,300,400,700,900" rel="stylesheet" />
-    <script src="https://kit.fontawesome.com/38a0ffb475.js" crossorigin="anonymous"></script>
-    <title>Guangyi Chen's Homepage</title>
-    <link rel="icon" type="image/png" href="assets/images/icon.png">
-    <!-- <script src="https://kit.fontawesome.com/38a0ffb475.js" crossorigin="anonymous"></script>
-Reflux Template
-https://templatemo.com/tm-531-reflux
--->
-    <!-- Bootstrap core CSS -->
-    <link href="vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet" />
-    <!-- Additional CSS Files -->
-    <link rel="stylesheet" href="assets/css/fontawesome.css" />
-    <link rel="stylesheet" href="assets/css/templatemo-style.css" />
-    <link rel="stylesheet" href="assets/css/owl.css" />
-    <link rel="stylesheet" href="assets/css/lightbox.css" />
-    <link rel="stylesheet" href="assets/css/academicons.min.css" />
+<meta charset="utf-8">
+<title>Guangyi Chen</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Guangyi Chen is a research scientist at MBZUAI and Carnegie Mellon University, working on causal representation learning, LLM agents and controllable generative AI.">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Guangyi Chen">
+<meta property="og:description" content="Aligning human and machine intelligence through causal representations">
+<meta property="og:url" content="https://chengy12.github.io/">
+<meta property="og:image" content="https://chengy12.github.io/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ffffff">
+<link rel="canonical" href="https://chengy12.github.io/">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="preload" href="fonts/nunito-200.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/nunito-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.className = "js"; try { if (localStorage.getItem("lang") === "zh") ["light", "regular", "medium"].forEach(function (w) { var l = document.createElement("link"); l.rel = "preload"; l.as = "font"; l.type = "font/woff2"; l.crossOrigin = ""; l.href = "fonts/wenkai-" + w + ".woff2"; document.head.append(l); }); } catch (e) { /* no storage */ }</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Guangyi Chen",
+  "alternateName": "陈广义",
+  "url": "https://chengy12.github.io/",
+  "email": "mailto:guangyichen1994@gmail.com",
+  "jobTitle": "Research Scientist",
+  "affiliation": [
+    { "@type": "CollegeOrUniversity", "name": "Mohamed bin Zayed University of Artificial Intelligence" },
+    { "@type": "CollegeOrUniversity", "name": "Carnegie Mellon University" }
+  ],
+  "alumniOf": { "@type": "CollegeOrUniversity", "name": "Tsinghua University" },
+  "knowsAbout": ["Causal representation learning", "LLM agents", "AI alignment", "Generative AI"],
+  "sameAs": ["https://scholar.google.com/citations?user=3lr1jTgAAAAJ", "https://github.com/CHENGY12"]
+}
+</script>
 </head>
+<body data-lang="en">
 
-<body>
-    <div id="page-wraper">
-        <!-- Sidebar Menu -->
-        <div class="responsive-nav">
-            <i class="fa fa-bars" id="menu-toggle"></i>
-            <div id="menu" class="menu">
-                <i class="fa fa-times" id="menu-close"></i>
-                <div class="container">
-                    <div class="image">
-                        <a href="#"><img src="assets/images/Guangyi_Chen2.jpg" alt="" /></a>
-                    </div>
-                    <div class="author-content">
-                        <h4>Guangyi Chen</h4>
-                        <p class="author__bio">Research Scientist, <br> MBZUAI & CMU </p>
-                        <!--              <span>Postdoctoral Research Fellow</span>
-              <span>MBZUAI, CMU</span> -->
-                    </div>
-                    <nav class="main-nav" role="navigation">
-                        <ul class="main-menu">
-                            <li><a href="#section1">About Me</a></li>
-                            <li><a href="#section2">My Research</a></li>
-                            <li><a href="#section3">Publications</a></li>
-                            <li><a href="#section4">Honors and Awards</a></li>
-                            <li><a href="#section5">Teaching</a></li>
-                            <li><a href="#section6">Academic Services</a></li>
-                        </ul>
-                    </nav>
-                    <div class="social-network">
-                        <ul class="soial-icons">
-                            <li>
-                                <a href="mailto:guangyichen1994@gmail.com"><i class="fa fa-envelope"></i></a>
-                            </li>
-                            <li>
-                                <a href="files/resume_oct25.pdf"><i class="ai ai-cv"></i></a>
-                            </li>
-                            <li>
-                                <a href="https://github.com/CHENGY12"><i class="fa-brands fa-github"></i></a>
-                            </li>
-                            <li>
-                                <a href="https://scholar.google.com/citations?hl=zh-CN&user=3lr1jTgAAAAJ"><i class="ai ai-google-scholar-square"></i></a>
-                            </li>
-                            <!--       <li>
-                  <a href="#"><i class="ai ai-google-scholar-square ai-2x"></i></a>
-                </li> -->
-                        </ul>
-                    </div>
-<!--                     <div class="copyright-text">
-                        <p>Copyright 2019 Reflux Design</p>
-                    </div> -->
-                </div>
-            </div>
-        </div>
-        <section class="section about-me" data-section="section1">
-            <div class="container">
-                <div class="section-heading">
-                    <h2>About Me</h2>
-                    <div class="line-dec"></div>
-                    <div class="left">
-                        <p>
-                            I am a research scientist at Carnegie Mellon University (CMU) and MBZUAI. I currently co-lead the Causal Learning and Reasoning (CLeaR) Group with Prof. <a href="https://www.andrew.cmu.edu/user/kunz1/"> Kun Zhang </a>. Prior to that, I received both my Ph.D. and B.S. degrees from Tsinghua University, advised by Prof. <a href="http://www.au.tsinghua.edu.cn/info/1110/1583.htm"> Jie Zhou </a> and Prof. <a href="http://ivg.au.tsinghua.edu.cn/Jiwen_Lu/"> Jiwen Lu </a>. My research interests include causality, representation learning, and computer vision. A central focus of my current work is to develop principled and practical methods for learning meaningful visual representations that support recognition, understanding, generation, and reasoning.
-                        </p>
-                        <p>
-                            <b> I’m currently on the academic job market!</b>
-                            If you’re interested in my research and believe I could be a strong addition to your department, I’d be glad to connect. Please don’t hesitate to reach out by dropping me an e-mail <a href="mailto:guangyichen1994@gmail.com"> guangyichen1994(at)gmail.com </a>.
-                        </p>
-                    </div>
-                </div>
-                <div class="section-news">
-                    <h2>News</h2>
-                    <div class="line-dec"></div>
-                    <div class="news">
-                        <p>
-                            <li style="margin: 5px;">
-                                <b>2026-11:</b> I was selected as a 2026 <a href="https://bigdataieee.org/BigData2026/">IEEE BigData</a> Rising Star.
-                            </li>
-                            <li style="margin: 5px;">
-                                <b>2026-11:</b> 1 paper on video understanding is accepted by TPAMI.
-                            </li>
-                            <li style="margin: 5px;">
-                                <b>2026-09:</b> 2 papers on LLM and video generation are accepted by <a href="https://nips.cc/">NeurIPS'2026</a>.
-                            </li>
-                            <li style="margin: 5px;">
-                                <b>2026-08:</b> 2 papers on MoE expert pruning for LLMs are accepted by Findings of <a href="https://2026.emnlp.org/">EMNLP'2026</a>.
-                            </li>
-                            <li style="margin: 5px;">
-                                <b>2026-06:</b> 2 papers on causal representation learning and generative models are accepted by <a href="https://eccv.ecva.net/">ECCV'2026</a>.
-                            </li>
-                            <li style="margin: 5px;">
-                                <b>2026-05:</b> 3 papers on causal representation learning are accepted by <a href="https://icml.cc/">ICML'2026</a>.
-                            </li>
-                            <li style="margin: 5px;">
-                                <b>2026-04:</b> 1 paper on diffusion language model is accepted by <a href="https://2026.aclweb.org/">ACL'2026</a>.
-                            </li>
-                            <li style="margin: 5px;">
-                                <b>2026-02:</b> 1 paper on causal representation learning for compositional generalization is accepted by <a href="https://cvpr.thecvf.com/">CVPR'2026</a>.
-                            </li>
-                            <li style="margin: 5px;">
-                                <b>2026-01:</b> 4 papers on causal representation learning, reasoning, causal discovery, and generative models are accepted by <a href="https://iclr.cc//">ICLR'2026</a>. We propose <strong style="color: #8c363e;">SR2</strong>, a framework that explains recurrent reasoning models (e.g., <a href="https://arxiv.org/abs/2506.21734">HRM</a>) through a selection mechanism <a href="https://arxiv.org/abs/2510.08222">[Paper]</a>, and <a href="https://github.com/dengyl20/SR2">[Code]</a>. 
-                            </li>
-                            <li style="margin: 5px;">
-                                <b>2026-01:</b> I gave a tutorial at AAAI 2026 on representation learning for LLMs. The slides and paper list are available <a href="https://srl4llm.github.io/">[tutorials]</a>. Many thanks to <a href="https://hanqi-qi.github.io/">Hanqi</a> and <a href="https://jonathan-schwarz.github.io/">Jonathan</a> for their contributions to the success of the tutorial.
-                            </li>
-                            <li style="margin: 5px;">
-                                <b>2025-11:</b> I have a wonderful visit to Hong Kong and give some talks on causal representation learning at <a href="https://www.hku.hk/">HKU</a>, <a href="https://www.cuhk.edu.hk/">CUHK</a>, <a href="https://hkust.edu.hk/">HKUST</a>, and <a href="https://www.hkbu.edu.hk/">HKBU</a>. Thanks so much to <a href="https://www.scifac.hku.hk/people/yin-guosheng">Prof. Yin Guosheng </a>, <a href="https://www.cse.cuhk.edu.hk/people/faculty/farzan-farnia/">Prof. Farzan Farnia </a>, <a href="https://seng.hkust.edu.hk/about/people/faculty/raymond-chi-wing-wong">Prof. Raymond Wong </a>, and <a href="https://bhanml.github.io/">Prof. Bo Han </a> for their hosts.
-                            </li>
-                            <li style="margin: 5px;">
-                              <b>2025-10:</b> Excited to release <a href="https://causal-verse.github.io/">CausalVerse</a>, a NeurIPS 2025 Spotlight! 🎉 
-                              It’s the first comprehensive benchmark for causal representation learning with controllable, high-fidelity simulations.  
-                              Welcome to join us to make CRL practical and powerful: 
-                              <a href="https://arxiv.org/abs/2510.14049">Arxiv</a>, 
-                              <a href="https://causal-verse.github.io/">Project page</a>, 
-                              <a href="https://huggingface.co/CausalVerse">Datasets</a>, and 
-                              <a href="https://github.com/CausalVerse/CausalVerseBenchmark">Code</a>.
-                            </li>
-                            <li style="margin: 5px;">
-                                <b>2025-09:</b> 5 papers on causal representation learning, vision language model, and generative models are accepted by <a href="https://neurips.cc/">NeurIPS'2025</a>.
-                            </li>
-                            <li style="margin: 5px;">
-                                <b>2025-08:</b> I give a talk at <a href="https://ucsd.edu/">UCSD</a> to discuss causal representation learning and trustworthy AI <a href="https://docs.google.com/presentation/d/1FbqKxVXpwq6tDamWyx1ol_H6Omx5bqvJ/edit?usp=drive_link&ouid=104705358491780464889&rtpof=true&sd=true">[slides]</a>, thanks <a href="https://biweihuang.com/">Biwei </a> for the invitation!
-                            </li>
-                            <li style="margin: 5px;">
-                                <b>2025-08:</b> 1 paper on causal representation learning is accepted by TPAMI.
-                            </li>
-                            <li style="margin: 5px;">
-                                <b>2025-06:</b> I give a talk at <a href="https://www.cityu.edu.hk/">City University of Hong Kong</a>, thanks <a href="https://fengleifan.github.io/Feng-Lei.Fan.github.io/about.html">Prof. Fenglei Fan </a> for the invitation!
-                            </li>
-                            <li style="margin: 5px;">
-                                <b>2025-05:</b> 3 papers on demonstrating causal representation learning and causal lens in Diffusion model, LLM, and domain adaptation are accepted by <a href="https://icml.cc/">ICML'2025</a>.
-                            </li>
-                            <li style="margin: 5px;">
-                                <b>2025-04:</b> I give talks at <a href="https://www.ntu.edu.sg/">NTU</a> and <a href="https://www.nus.edu.sg/">NUS</a> to discuss causal representation in visual understanding <a href="https://docs.google.com/presentation/d/19CWe26XWibsuqw-MVU49WdS-kz2M6MAJ/edit?usp=drive_link&ouid=104705358491780464889&rtpof=true&sd=true">[slides]</a>, thanks <a href="https://dr.ntu.edu.sg/cris/rp/rp02343">Prof. Dacheng Tao</a> and <a href="https://www.comp.nus.edu.sg/~xiaoxk/">Prof. Xiaokui Xiao</a> for hosting me!
-                            </li>
-                            <li style="margin: 5px;">
-                                <b>2025-03:</b> SmartCLIP is selected as <b>Highlight </b> by <a href="https://cvpr.thecvf.com/">CVPR'2025</a>.
-                            </li>
-                            <li style="margin: 5px;">
-                                <b>2025-02:</b> IDOL is selected as <b>Oral </b> by <a href="https://iclr.cc/">ICLR'2025</a>.
-                            </li>
-                            <li style="margin: 5px;">
-                                <b>2025-02:</b> 1 paper on causal representation learning and CLIP model is accepted by <a href="https://cvpr.thecvf.com/">CVPR'2025</a>.
-                            </li>
-                            <li style="margin: 5px;">
-                                <b>2025-01:</b> 4 papers on causal representation learning are accepted by <a href="https://iclr.cc/">ICLR'2025</a>.
-                            </li>
-                            <li style="margin: 5px;">
-                                <b>2025-01:</b> 1 paper on causal representation learning is accepted by <a href="https://www2025.thewebconf.org/">WWW'2025</a>.
-                            </li>
-                            <!-- <li style="margin: 5px;">
-                                <b>2024-10:</b> 4 papers on causal representation learning and causal discovery are accepted by <a href="https://neurips.cc/">NeurIPS'2024</a>.
-                            </li>
-                            <li style="margin: 5px;">
-                                <b>2024-09:</b> 1 paper on understanding LLMs's representation is accepted by <a href="https://2024.emnlp.org/">EMNLP'2024</a>.
-                            </li>
-                            <li style="margin: 5px;">
-                                <b>2024-09:</b> I give a talk at <a href="https://pattern.swarma.org/study_group/46">swarma(集智)</a> about causal representation learning <a href="https://chengy12.github.io/files/Causal Representation Learning.pdf">[slides]</a>.
-                            </li>
-                            <li style="margin: 5px;">
-                                <b>2024-07:</b> 1 paper on efficient generation of LLMs is accepted by <a href="https://eccv.ecva.net/">ECCV'2024</a>.
-                            </li>
-                            <li style="margin: 5px;">
-                                <b>2024-07:</b> Call for Papers for our <a href="https://crl-community.github.io/neurips24.html">Causal Representation Learning Workshop@NeurIPS 2024</a>: Welcome to submit your paper at <a href="https://openreview.net/group?id=NeurIPS.cc/2024/Workshop/CRL">Openreview</a>! 
-                            </li>
-                            <li style="margin: 5px;">
-                                <b>2024-07:</b> I give a talk at <a href="https://www.spco.cc/pcic/">Pacific Causal Inference Conference (PCIC)</a> about causal representation learning for video understanding <a href="https://chengy12.github.io/files/Causal Representation Learning for Video Understanding (PCIC).pdf">[slides]</a>.
-                            </li>
-                            <li style="margin: 5px;">
-                                <b>2024-06:</b> I co-orginize the <a href="https://crl-community.github.io/icdm24.html">Causal Representation Learning Workshop</a> at <a href="https://icdm2024.org/"> ICDM 2024</a>. See you at Abu Dhabi in Deceber. 
-                            </li>
-                            <li style="margin: 5px;">
-                                <b>2024-06:</b> I give a talk at <a href="http://valser.org/">Valse</a> to discuss prompt learning and visual context <a href="https://chengy12.github.io/files/Prompt Learning valse talk.pdf">[slides]</a>, thanks <a href="https://www.tfzhou.com/">Prof. Tianfei Zhou</a> for the invitation!
-                            </li>
-                            <li style="margin: 5px;">
-                                <b>2024-05:</b> 2 papers on causal representation learning are accepted by <a href="https://icml.cc/">ICML'2024</a>.
-                            </li>
-                            <li style="margin: 5px;">
-                                <b>2024-02:</b> 1 paper on video understanding is accepted by <a href="https://cvpr.thecvf.com/">CVPR'2024</a>.
-                            </li>
-                            <li style="margin: 5px;">
-                                <b>2024-01:</b> 3 papers on visaul reasonsing and causality are accepted by <a href="https://iclr.cc/">ICLR'2024</a>.
-                            </li>
-                            <li style="margin: 5px;">
-                                <b>2024-01:</b> 1 paper on graph representation learning is accepted by <a href="https://www2024.thewebconf.org/">WWW'2024</a>.
-                            </li> -->
-<!--                             <li style="margin: 5px;">
-                                <b>2023-12:</b> 1 paper on prompt learning is accepted by <a href="https://aaai.org/aaai-conference/">AAAI'2024</a> as <strong>Oral</strong>.
-                            </li>
-                            <li style="margin: 5px;">
-                                <b>2023-09:</b> 3 paper (1 <strong>Spotlight</strong>) on causal representation learning, domain adaptation, and trajectory prediction are accepted by <a href="https://nips.cc/">NeurIPS'2023</a>.
-                            </li>
-                            <li style="margin: 5px;">
-                                <b>2023-07:</b> 1 paper on visual reasoning is accepted by <a href="https://iccv2023.thecvf.com/">ICCV'2023</a>.
-                            </li>
-                            <li style="margin: 5px;">
-                                <b>2023-04:</b> 1 paper on graph representation learning is accepted by <a href="https://icml.cc/">ICML'2023</a>.
-                            </li>
-                            <li style="margin: 5px;">
-                                <b>2023-03:</b> Our paper using a causal perspective to understand MAE is selected as <b>Highlight (top 2.5%)</b> at <a href="https://cvpr2023.thecvf.com/">CVPR'2023</a>.
-                            </li>
-                            <li style="margin: 5px;">
-                                <b>2023-02:</b> 3 papers on causality, trajectory prediction, and prompt learning are accepted by <a href="https://cvpr2023.thecvf.com/">CVPR'2023</a>.
-                            </li>
-                            <li style="margin: 5px;">
-                                <b>2023-01:</b> 2 papers on prompt learning (<a href="https://arxiv.org/abs/2210.01253">PLOT</a> as <strong>Spotlight</strong>) and video understanding are accepted by <a href="https://iclr.cc/">ICLR'2023</a>.
-                            </li> -->
-<!--                             <li style="margin: 5px;">
-                                <b>2022-11:</b> 1 paper on domain adaptation is accepted by <a href="https://aaai.org/Conferences/AAAI-23/">AAAI'2023</a> as <strong>Oral</strong>.
-                            </li>
-                            <li style="margin: 5px;">
-                                <b>2022-09:</b> I will serve as a publicity chair for <a href="https://www.cclear.cc/">CLeaR'2023</a>.
-                            </li>
-                            <li style="margin: 5px;">
-                                <b>2022-09:</b> 1 paper on causal representation learning is accepted by <a href="https://neurips.cc/">NeurIPS'2022</a>.
-                            </li>
-                            <li style="margin: 5px;">
-                                <b>2022-05:</b> 1 paper on domain adaptation is accepted by <a href="https://icml.cc/">ICML'2022</a>.
-                            </li>
-                            <li style="margin: 5px;">
-                                <b>2022-04:</b> 2 paper on video understanding are accepted by <a href="https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=83">TIP</a>.
-                            </li>
-                            <li style="margin: 5px;">
-                                <b>2022-03:</b> 3 paper (including 1 <strong>Oral</strong>) are accepted by <a href="https://cvpr2022.thecvf.com/">CVPR'2022</a>.
-                            </li>
-                            <li style="margin: 5px;">
-                                <b>2021-11:</b> Our python package for causal discovery <a href="https://causal-learn.readthedocs.io/en/latest/">causal-learn</a> is released. Any feedback is welcome.
-                            </li>
-                            <li style="margin: 5px;">
-                                <b>2021-11:</b> I give a talk at <a href="https://www.epfl.ch/en/">EPFL</a> to introduce using causal inference for computer vision task <a href="https://chengy12.github.io/files/Talk of Causility in CV.pdf">[slides]</a>, thanks <a href="https://sites.google.com/view/yuejiangliu/home">Yuejiang</a> for the invitation!
-                            </li>
-                            <li style="margin: 5px;">
-                                <b>2021-07:</b> 1 paper on person re-identification and attention learning is accepted by <a href="https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=83">TIP</a>.
-                            </li>
-                            <li style="margin: 5px;">
-                                <b>2021-07:</b> 3 paper on trajectory prediction and attention learning are accepted by <a href="http://iccv2021.thecvf.com/">ICCV'2021</a>.
-                            </li>
-                            <li style="margin: 5px;">
-                                <b>2021-03:</b> 1 paper on unintentional action localization is accepted by <a href="https://2021.ieeeicme.org/">ICME'2021</a>.
-                            </li>
-                            <li style="margin: 5px;">
-                                <b>2020-07:</b> 2 papers on person re-identification are accepted by <a href="https://eccv2020.eu/">ECCV'2020</a>.
-                            </li>
-                            <li style="margin: 5px;">
-                                <b>2020-06:</b> Our team pangpang (I and <a href="https://raoyongming.github.io/">Yongming</a>) won the 2nd place in Semi-Supervised Recognition Challenge at <a href="https://sites.google.com/view/fgvc7">FGVC7</a> (CVPR 2020).
-                            </li>
-                            <li style="margin: 5px;">
-                                <b>2020-05:</b> 1 paper is accepted by <a href="https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=83">TIP</a>.
-                            </li>
-                            <li style="margin: 5px;">
-                                <b>2019-07:</b> 2 papers are accepted by <a href="http://iccv2019.thecvf.com/">ICCV'2019</a>.
-                            </li>
-                            <li style="margin: 5px;">
-                                <b>2019-03:</b> 1 paper is accepted by <a href="https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=83">TIP</a>.
-                            </li> -->
-                        </p>
-                    </div>
-                </div>
-            </div>
-        </section>
-        
+<header class="strip" id="strip">
+  <svg aria-hidden="true"></svg>
+  <p class="who"><span class="en">Guangyi Chen</span><span class="zh">陈广义</span></p>
+  <nav>
+    <a href="#home"><span class="en">Home</span><span class="zh">主页</span></a>
+    <a href="#news"><span class="en">News</span><span class="zh">新闻</span></a>
+    <a href="#research"><span class="en">Research</span><span class="zh">研究</span></a>
+    <a href="#publications"><span class="en">Publications</span><span class="zh">论文</span></a>
+    <a href="#about"><span class="en">About</span><span class="zh">关于</span></a>
+  </nav>
+  <button class="lang" type="button"><span class="en" lang="zh-CN">中文</span><span class="zh" lang="en">English</span></button>
+</header>
 
-<section class="section my-research" data-section="section2">
-  <div class="container">
-    <div class="section-heading">
-      <h2>Research Topics</h2>
-      <div class="line-dec"></div>
+<main>
 
-      <div class="row">
-        <div class="isotope-wrapper">
-          <form class="isotope-toolbar">
-            <label>
-              <input type="radio" data-type="*" name="isotope-filter" />
-              <span>All</span>
-            </label>
-            <label>
-              <input type="radio" data-type="causality" name="isotope-filter" />
-              <span>Causality</span>
-            </label>
-            <label>
-              <input type="radio" data-type="causal-representation" name="isotope-filter" checked />
-              <span>Causal Representation Learning</span>
-            </label>
-            <label>
-              <input type="radio" data-type="multimodal" name="isotope-filter" />
-              <span>Multimodal Learning</span>
-            </label>
-            <label>
-              <input type="radio" data-type="generative-ai" name="isotope-filter" />
-              <span>Generative AI</span>
-            </label>
-            <label>
-              <input type="radio" data-type="video-understanding" name="isotope-filter" />
-              <span>Video Understanding</span>
-            </label>
-            <label>
-              <input type="radio" data-type="attention-representation" name="isotope-filter" />
-              <span>Attention Mechanism for Representation</span>
-            </label>
-          </form>
-
-          <div class="isotope-box">
-            <div class="isotope-item" data-type="multimodal">
-              <figure class="snip1321" ondblclick="window.open('https://arxiv.org/pdf/2308.08414.pdf', '_blank');">
-                <img src="assets/images/tem-adapter.jpg" alt="Tem-adapter" />
-                <figcaption>
-                  <h4>Tem-adapter: Adapting Image-Text Pretraining for Video Question Answer</h4>
-                  <span>We present Tem-Adapter, a method for video question answering that leverages image-based knowledge and introduces temporal and semantic alignment.</span>
-                </figcaption>
-              </figure>
-            </div>
-
-            <!-- <div class="isotope-item" data-type="generative-ai">
-              <figure class="snip1321" ondblclick="window.open('https://openaccess.thecvf.com/content/CVPR2023/papers/Chen_Unsupervised_Sampling_Promoting_for_Stochastic_Human_Trajectory_Prediction_CVPR_2023_paper.pdf', '_blank');">
-                <img src="assets/images/bosampler.png" alt="Trajectory prediction" />
-                <figcaption>
-                  <h4>Unsupervised Sampling Promoting for Stochastic Human Trajectory Prediction</h4>
-                  <span>We formulate stochastic trajectory sampling as a Bayesian optimization process to improve human trajectory prediction in an unsupervised manner.</span>
-                </figcaption>
-              </figure>
-            </div> -->
-
-            <div class="isotope-item" data-type="causal-representation">
-              <figure class="snip1321" ondblclick="window.open('https://arxiv.org/abs/2306.04898', '_blank');">
-                <img src="assets/images/causal_mae.png" alt="Causal MAE" />
-                <figcaption>
-                  <h4>Understanding Masked Autoencoders via Hierarchical Latent Variable Models</h4>
-                  <span>We provide a causal perspective on masked autoencoders and analyze how latent variables can be identified in hierarchical generative models.</span>
-                </figcaption>
-              </figure>
-            </div>
-
-            <div class="isotope-item" data-type="video-understanding">
-              <figure class="snip1321" ondblclick="window.open('https://openreview.net/pdf?id=RlPmWBiyp6w', '_blank');">
-                <img src="assets/images/gain.png" alt="GAIN" />
-                <figcaption>
-                  <h4>GAIN: On the Generalization of Instructional Action Understanding</h4>
-                  <span>We introduce GAIN, a benchmark for analyzing the generalization ability of instructional action understanding models.</span>
-                </figcaption>
-              </figure>
-            </div>
-
-            <div class="isotope-item" data-type="generative-ai">
-              <figure class="snip1321" ondblclick="window.open('https://arxiv.org/pdf/2203.13777.pdf', '_blank');">
-                <img src="assets/images/mid.jpg" alt="MID" />
-                <figcaption>
-                  <h4>Stochastic Trajectory Prediction via Motion Indeterminacy Diffusion</h4>
-                  <span>We formulate trajectory prediction as the reverse process of motion indeterminacy diffusion and develop a generative framework for stochastic forecasting.</span>
-                </figcaption>
-              </figure>
-            </div>
-
-            <div class="isotope-item" data-type="attention-representation">
-              <figure class="snip1321" ondblclick="window.open('https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=8675957', '_blank');">
-                <img src="assets/images/tip19.jpg" alt="Spatial-temporal attention" />
-                <figcaption>
-                  <h4>Spatial-Temporal Attention-aware Learning for Video-based Person Re-identification</h4>
-                  <span>We develop a spatial-temporal attention framework to discover salient visual clues across both spatial and temporal dimensions.</span>
-                </figcaption>
-              </figure>
-            </div>
-
-            <div class="isotope-item" data-type="video-understanding">
-              <figure class="snip1321" ondblclick="window.open('https://ieeexplore.ieee.org/document/9751384/', '_blank');">
-                <img src="assets/images/tip2022a.jpg" alt="Unintentional action localization" />
-                <figcaption>
-                  <h4>Probabilistic Temporal Modeling for Unintentional Action Localization</h4>
-                  <span>We propose a probabilistic framework with dense temporal predictions to model annotation uncertainty in unintentional action localization.</span>
-                </figcaption>
-              </figure>
-            </div>
-
-            <div class="isotope-item" data-type="causality">
-              <figure class="snip1321" ondblclick="window.open('https://ieeexplore.ieee.org/document/9758637/', '_blank');">
-                <img src="assets/images/tip2022_b.png" alt="Counterfactual examples" />
-                <figcaption>
-                  <h4>Unintentional Action Localization via Counterfactual Examples</h4>
-                  <span>We disentangle content and intention effects by constructing counterfactual video examples and learning hidden causal processes contrastively.</span>
-                </figcaption>
-              </figure>
-            </div>
-
-<!--             <div class="isotope-item" data-type="video-understanding">
-              <figure class="snip1321" ondblclick="window.open('https://sites.google.com/view/finediving', '_blank');">
-                <img src="assets/images/finediving.png" alt="FineDiving" />
-                <figcaption>
-                  <h4>FineDiving: A Fine-grained Dataset for Procedure-aware Action Quality Assessment</h4>
-                  <span>We construct FineDiving, a fine-grained benchmark for explainable action quality assessment.</span>
-                </figcaption>
-              </figure>
-            </div> -->
-
-            <div class="isotope-item" data-type="causality">
-              <figure class="snip1321" ondblclick="window.open('https://arxiv.org/pdf/2107.14202.pdf', '_blank');">
-                <img src="assets/images/causal.png" alt="Counterfactual trajectory prediction" />
-                <figcaption>
-                  <h4>Human Trajectory Prediction via Counterfactual Analysis</h4>
-                  <span>We propose a counterfactual framework for human trajectory prediction to investigate causal effects and mitigate environmental bias.</span>
-                </figcaption>
-              </figure>
-            </div>
-
-<!--             <div class="isotope-item" data-type="generative-ai">
-              <figure class="snip1321" ondblclick="window.open('https://arxiv.org/pdf/2107.14204.pdf', '_blank');">
-                <img src="assets/images/model_dis.png" alt="Distribution discrimination" />
-                <figcaption>
-                  <h4>Personalized Trajectory Prediction via Distribution Discrimination</h4>
-                  <span>We present a self-supervised distribution discrimination method to model personalized motion patterns through latent distribution discovery.</span>
-                </figcaption>
-              </figure>
-            </div> -->
-
-            <div class="isotope-item" data-type="attention-representation">
-              <figure class="snip1321" ondblclick="window.open('https://arxiv.org/abs/2108.08728', '_blank');">
-                <img src="assets/images/CAL.png" alt="Counterfactual attention learning" />
-                <figcaption>
-                  <h4>Counterfactual Attention Learning for Fine-Grained Visual Categorization and Re-identification</h4>
-                  <span>We propose a counterfactual attention learning framework that evaluates attention quality and provides an effective supervisory signal for representation learning.</span>
-                </figcaption>
-              </figure>
-            </div>
-
-            <div class="isotope-item" data-type="attention-representation">
-              <figure class="snip1321" ondblclick="window.open('https://arxiv.org/abs/2108.05340', '_blank');">
-                <img src="assets/images/apnet.png" alt="Attention pyramid" />
-                <figcaption>
-                  <h4>Person Re-identification via Attention Pyramid</h4>
-                  <span>We propose attention pyramid networks based on a split-attend-merge-stack design to learn multi-scale attention-based representations.</span>
-                </figcaption>
-              </figure>
-            </div>
-
-            <div class="isotope-item" data-type="causal-representation">
-              <figure class="snip1321" ondblclick="window.open('https://arxiv.org/abs/2401.14535', '_blank');">
-                <img src="assets/images/caring.png" alt="CaRiNG" />
-                <figcaption>
-                  <h4>CaRiNG: Learning Temporal Causal Representation under Non-Invertible Generation Process</h4>
-                  <span>We propose CaRiNG to learn temporal causal representations under non-invertible generation processes, enabling more identifiable and structured representation learning from sequential observations.</span>
-                </figcaption>
-              </figure>
-            </div>
-
-            <div class="isotope-item" data-type="video-understanding">
-              <figure class="snip1321" ondblclick="window.open('https://www.ecva.net/papers/eccv_2020/papers_ECCV/papers/123530647.pdf', '_blank');">
-                <img src="assets/images/0648.jpg" alt="Temporal coherence" />
-                <figcaption>
-                  <h4>Temporal Coherence or Temporal Motion: Which is More Critical for Video-based Person Re-identification?</h4>
-                  <span>We show that temporal coherence is more critical than temporal motion for video-based person re-identification and introduce adversarial feature augmentation to emphasize it.</span>
-                </figcaption>
-              </figure>
-            </div>
-
-           <!--  <div class="isotope-item" data-type="causal-representation">
-              <figure class="snip1321" ondblclick="window.open('https://www.ecva.net/papers/eccv_2020/papers_ECCV/papers/123530630.pdf', '_blank');">
-                <img src="assets/images/framework_0645.png" alt="Credible metric learning" />
-                <figcaption>
-                  <h4>Deep Credible Metric Learning for Unsupervised Domain Adaptation Person Re-identification</h4>
-                  <span>We progressively mine credible training samples to reduce the impact of noisy pseudo-labels in unsupervised domain adaptation.</span>
-                </figcaption>
-              </figure>
-            </div> -->
-
-            <div class="isotope-item" data-type="attention-representation">
-              <figure class="snip1321" ondblclick="window.open('https://openaccess.thecvf.com/content_ICCV_2019/papers/Chen_Self-Critical_Attention_Learning_for_Person_Re-Identification_ICCV_2019_paper.pdf', '_blank');">
-                <img src="assets/images/1046.PNG" alt="Self-critical attention learning" />
-                <figcaption>
-                  <h4>Self-Critical Attention Learning for Person Re-Identification</h4>
-                  <span>We present a self-critical attention learning method in which a critic module examines and supervises attention-based representation learning.</span>
-                </figcaption>
-              </figure>
-            </div>
-
-            <div class="isotope-item" data-type="multimodal">
-              <figure class="snip1321" ondblclick="window.open('https://arxiv.org/pdf/2210.01253.pdf', '_blank');">
-                <img src="assets/images/PLOT.jpg" alt="PLOT" />
-                <figcaption>
-                  <h4>Prompt Learning with Optimal Transport for Vision-Language Models</h4>
-                  <span>We learn multiple comprehensive prompts with optimal transport to better adapt pretrained vision-language models.</span>
-                </figcaption>
-              </figure>
-            </div>
-
-           <!--  <div class="isotope-item" data-type="causal-representation">
-              <figure class="snip1321" ondblclick="window.open('https://arxiv.org/pdf/2301.04265.pdf', '_blank');">
-                <img src="assets/images/advalign.png" alt="Adversarial alignment" />
-                <figcaption>
-                  <h4>Adversarial Alignment for Source Free Object Detection</h4>
-                  <span>We propose a variance-based detection criterion to construct pseudo-supervision for source-free adaptive object detection.</span>
-                </figcaption>
-              </figure>
-            </div> -->
-
-            <div class="isotope-item" data-type="multimodal">
-              <figure class="snip1321" ondblclick="window.open('https://arxiv.org/abs/2112.01518', '_blank');">
-                <img src="assets/images/denseclip.jpg" alt="DenseCLIP" />
-                <figcaption>
-                  <h4>DenseCLIP: Language-Guided Dense Prediction with Context-Aware Prompting</h4>
-                  <span>DenseCLIP adapts pretrained CLIP knowledge, both implicitly and explicitly, for dense prediction tasks.</span>
-                </figcaption>
-              </figure>
-            </div>
-
-            <div class="isotope-item" data-type="causal-representation">
-              <figure class="snip1321" ondblclick="window.open('https://arxiv.org/abs/2510.14049', '_blank');">
-                <img src="assets/images/causalverse.jpg" alt="CausalVerse" />
-                <figcaption>
-                  <h4>CausalVerse: Benchmarking Causal Representation Learning with Configurable High-Fidelity Simulations</h4>
-                  <span>CausalVerse provides a comprehensive benchmark for causal representation learning with controllable, high-fidelity simulations enabling systematic evaluation.</span>
-                </figcaption>
-              </figure>
-            </div>
-
-            <div class="isotope-item" data-type="multimodal">
-              <figure class="snip1321" ondblclick="window.open('https://arxiv.org/pdf/2510.10487', '_blank');">
-                <img src="assets/images/self-refinement.png" alt="Self-Refinement" />
-                <figcaption>
-                  <h4>Towards Self-Refinement of Vision-Language Models with Triangular Consistency</h4>
-                  <span>We propose a self-refinement framework for vision-language models that improves instruction tuning through synthetic generation and triangular consistency filtering.</span>
-                </figcaption>
-              </figure>
-            </div>
-
-            
-
-             <div class="isotope-item" data-type="generative-ai">
-              <figure class="snip1321" ondblclick="window.open('https://openreview.net/pdf?id=hUHRTaTfvZ', '_blank');">
-                <img src="assets/images/figure_atomic.png" alt="Learning Vision and Language Concepts for Controllable Image Generation" />
-                <figcaption>
-                  <h4>Learning Vision and Language Concepts for Controllable Image Generation</h4>
-                  <span>We study how to learn vision and language concepts for controllable image generation, enabling more interpretable and flexible control over generated visual content.</span>
-                </figcaption>
-              </figure>
-            </div>
-
-            <div class="isotope-item" data-type="generative-ai">
-              <figure class="snip1321" ondblclick="window.open('https://arxiv.org/pdf/2406.00519', '_blank');">
-                <img src="assets/images/hierarchical_orders.jpg" alt="Learning Discrete Concepts in Latent Hierarchical Models" />
-                <figcaption>
-                  <h4>Learning Discrete Concepts in Latent Hierarchical Models</h4>
-                  <span>We study discrete concept learning in latent hierarchical models, providing a structured framework for controllable and interpretable generation.</span>
-                </figcaption>
-              </figure>
-            </div>
-
-            <div class="isotope-item" data-type="causal-representation">
-              <figure class="snip1321" ondblclick="window.open('https://arxiv.org/pdf/2210.13647.pdf', '_blank');">
-                <img src="assets/images/tdrl3.jpg" alt="Temporally disentangled representation learning" />
-                <figcaption>
-                  <h4>Temporally Disentangled Representation Learning</h4>
-                  <span>We propose a framework to recover time-delayed latent causal variables and identify their relations from sequential data under stationary environments and distribution shifts.</span>
-                </figcaption>
-              </figure>
-            </div>
-
-            <div class="isotope-item" data-type="video-understanding">
-              <figure class="snip1321" ondblclick="window.open('https://openreview.net/pdf?id=Cu5wJa5LGO', '_blank');">
-                <img src="assets/images/llcp_visulization_4.jpg" alt="LLCP" />
-                <figcaption>
-                  <h4>LLCP: Learning Latent Causal Processes for Reasoning-based Video Question Answering</h4>
-                  <span>We propose LLCP to learn latent causal processes for reasoning-based video question answering, enabling more structured temporal understanding and causal reasoning in videos.</span>
-                </figcaption>
-              </figure>
-            </div>
-
-
-            <div class="isotope-item" data-type="generative-ai">
-              <figure class="snip1321" ondblclick="window.open('https://arxiv.org/pdf/2502.02690', '_blank');">
-                <img src="assets/images/video-generation.jpg" alt="Controllable Video Generation with Provable Disentanglement" />
-                <figcaption>
-                  <h4>Controllable Video Generation with Provable Disentanglement</h4>
-                  <span>We study controllable video generation with provable disentanglement, enabling more interpretable control over dynamic visual content.</span>
-                </figcaption>
-              </figure>
-            </div>
-
-            <div class="isotope-item" data-type="causality">
-              <figure class="snip1321" ondblclick="window.open('https://openreview.net/forum?id=pfvcsgFrJ6', '_blank');">
-                <img src="assets/images/causal_discovery.png" alt="On Causal Discovery in the Presence of Deterministic Relations" />
-                <figcaption>
-                  <h4>On Causal Discovery in the Presence of Deterministic Relations</h4>
-                  <span>We study causal discovery in the presence of deterministic relations and develop a principled framework for identifying causal structure under such dependencies.</span>
-                </figcaption>
-              </figure>
-            </div>
-
-            <div class="isotope-item" data-type="causality">
-              <figure class="snip1321" ondblclick="window.open('https://openreview.net/pdf?id=nHkMm0ywWm', '_blank');">
-                <img src="assets/images/latent_discovery.png" alt="Structural Estimation of Partially Observed Linear Non-Gaussian Acyclic Model" />
-                <figcaption>
-                  <h4>Structural Estimation of Partially Observed Linear Non-Gaussian Acyclic Model: A Practical Approach with Identifiability</h4>
-                  <span>We propose a practical and identifiable approach for structural estimation in partially observed linear non-Gaussian acyclic models.</span>
-                </figcaption>
-              </figure>
-            </div>
-
-
-
-            <!-- <div class="isotope-item" data-type="causal-representation">
-              <figure class="snip1321" ondblclick="window.open('https://proceedings.mlr.press/v162/kong22a/kong22a.pdf', '_blank');">
-                <img src="assets/images/partial3.jpg" alt="Partial disentanglement" />
-                <figcaption>
-                  <h4>Partial Disentanglement for Domain Adaptation</h4>
-                  <span>We develop a partially identifiable framework for domain adaptation that minimizes unnecessary effects of domain shift while preserving stable causal mechanisms.</span>
-                </figcaption>
-              </figure>
-            </div> -->
-
-          </div>
+<!-- ============================== Home ============================== -->
+<section class="view" id="home" aria-labelledby="h-home">
+  <div class="hero">
+    <div class="intro">
+      <h1 id="h-home" tabindex="-1"><span class="en">Guangyi Chen</span><span class="zh">陈广义</span></h1>
+      <p class="say"><span class="en">Aligning human and machine intelligence through causal representations</span><span class="zh">以因果表征，<br>对齐人类智能与机器智能</span></p>
+      <div class="me">
+        <img src="me.webp" width="637" height="745" alt="Guangyi Chen">
+        <div>
+          <p class="en">Guangyi Chen is a research scientist at MBZUAI and Carnegie Mellon University, co-leading the CLeaR group with <a href="https://www.andrew.cmu.edu/user/kunz1/">Prof. Kun Zhang</a>. Guangyi’s research centers on causal representation learning: recovering the causal variables hidden in complex data, and using them to align models with people and with one another. He demonstrates the controllability of causal representations in video generation and LLM&nbsp;agents.</p>
+          <p class="zh">陈广义是 MBZUAI 和卡内基梅隆大学（CMU）的研究科学家，与<a class="whole" href="https://www.andrew.cmu.edu/user/kunz1/">张坤教授</a>共同带领因果学习与推理（CLeaR）课题组。研究以因果表征学习为核心：从复杂数据中恢复潜在的因果变量，并以此实现人与模型、模型与模型的对齐。他在视频生成和 LLM agent 上展示了因果表征带来的可控性。</p>
+          <ul class="links">
+            <li><a href="mailto:guangyichen1994@gmail.com"><span class="en">Email</span><span class="zh">邮箱</span></a></li>
+            <li><a href="https://scholar.google.com/citations?user=3lr1jTgAAAAJ">Google Scholar</a></li>
+            <li><a href="https://github.com/CHENGY12">GitHub</a></li>
+            <li><a href="files/resume_oct25.pdf"><span class="en">CV</span><span class="zh">简历</span></a></li>
+          </ul>
         </div>
       </div>
+    </div>
+    <figure class="toy" id="toy">
+      <div class="world" id="world"></div>
+      <div class="switch" id="layer">
+        <button type="button" aria-pressed="true" data-graph="0"><span class="en">What you see</span><span class="zh">看到的</span></button>
+        <button type="button" aria-pressed="false" data-graph="1"><span class="en">What causes it</span><span class="zh">背后的原因</span></button>
+      </div>
+      <div class="knobs" id="knobs">
+        <label><span class="en">Time of day</span><span class="zh">时间</span><input type="range" id="k-sun" min="0" max="1" step=".005"></label>
+        <label><span class="en">Wind</span><span class="zh">风</span><input type="range" id="k-wind" min="0" max="1" step=".01"></label>
+        <label><span class="en">Rain</span><span class="zh">雨</span><input type="range" id="k-rain" min="0" max="1" step=".01"></label>
+      </div>
+    </figure>
+  </div>
+  <div class="brief" id="brief"></div>
+</section>
+
+<!-- ============================== News ============================== -->
+<section class="view" id="news" aria-labelledby="h-news">
+  <h1 id="h-news" tabindex="-1"><span class="en">News</span><span class="zh">新闻</span></h1>
+  <figure class="year"><div id="year"></div><figcaption id="sheetname" aria-live="polite"></figcaption></figure>
+  <ol class="log" id="log"></ol>
+</section>
+
+<!-- ============================ Research ============================ -->
+<section class="view" id="research" aria-labelledby="h-research">
+  <h1 id="h-research" tabindex="-1"><span class="en">Research</span><span class="zh">研究</span></h1>
+  <p class="lead"><span class="en">Guangyi’s research starts from causal representation learning and carries it into LLM agents and controllable generative AI. The common goal is alignment, between people and models and between one model and another.</span><span class="zh">研究围绕因果表征学习展开，并在 language model agent 和可控生成式 AI 等方向进行应用探索。其内在核心是语义表征的对齐，既包括人与模型的对齐，也包括模型之间的对齐。</span></p>
+
+  <article class="topic">
+    <div class="words"><div>
+      <h2><span class="en">Causal representation learning</span><span class="zh">因果表征学习</span></h2>
+      <p><span class="en">Video, images, text and time series are like shadows of a simpler causal process. This direction asks when the variables of that process can be identified from data, and builds methods and benchmarks that recover them.</span><span class="zh">视频、图像、文本和时间序列，就像更简单的因果过程投下的影子。这个方向研究其中的变量在什么条件下可以从数据中辨识出来，并提出恢复它们的方法和评测基准。</span></p>
+    </div></div>
+    <div class="example">
+      <div class="cite"><h3><a href="https://arxiv.org/abs/2401.14535">CaRiNG: Learning Temporal Causal Representation under Non-Invertible Generation Process</a></h3> <small>ICML 2024, <a href="https://github.com/sanshuiii/CaRiNG"><span class="en">code</span><span class="zh">代码</span></a></small> <button type="button" class="more" aria-expanded="false" aria-controls="more-crl"><span class="en">More papers</span><span class="zh">更多论文</span></button></div>
+      <div class="fold" id="more-crl"><div><ul data-papers="CausalVerse|On the Identification of Temporal Causal Representation with Instantaneous|Temporally Disentangled Representation Learning"></ul></div></div>
+      <figure id="cups"></figure>
+    </div>
+  </article>
+
+  <article class="topic">
+    <div class="words"><div>
+      <h2><span class="en">LLM agents</span><span class="zh">LLM agent</span></h2>
+      <p><span class="en">Language models now work through long tasks on their own. This direction studies what such agents need inside: a memory they can manage, reasoning that corrects itself, a model of the world they act in, and more. The aim is agents whose inner state people can read, check and steer, making them transparent, safe and controllable.</span><span class="zh">大语言模型正在成为能独立完成长任务的 agent。这个方向研究它们内部需要什么：能自己管理的记忆、能自我修正的推理、对所处环境的认识等等。目标是让人能读懂、检查并引导 agent 的内部状态，做到透明、安全、可控。</span></p>
+    </div></div>
+    <div class="example">
+      <div class="cite"><h3><a href="https://arxiv.org/abs/2610.25550">Editing as Language: Teaching LLM Agents a Grammar for Native Context Editing</a></h3> <small>arXiv 2026, <a href="https://dengyl20.github.io/native-context-editing/"><span class="en">project page</span><span class="zh">项目主页</span></a></small> <button type="button" class="more" aria-expanded="false" aria-controls="more-agents"><span class="en">More papers</span><span class="zh">更多论文</span></button></div>
+      <div class="fold" id="more-agents"><div><ul data-papers="Deployment-Memory|Selection, Reflection|From Reasoning Traces|Learning Task-Sufficient World Models"></ul></div></div>
+      <figure id="agent"></figure>
+    </div>
+    <div class="recipe">
+      <h3><span class="en">How Editing as Language puts memory into the model</span><span class="zh">Editing as Language 怎样把记忆能力放进模型</span></h3>
+      <div>
+        <svg class="pen" viewBox="0 0 330 140" aria-hidden="true"><rect class="p" x="1" y="2" width="328" height="136" rx="13"/><rect class="p" x="12" y="13" width="27.8" height="31" rx="5"/><rect class="p" x="46.8" y="13" width="27.8" height="31" rx="5"/><rect class="p" x="81.6" y="13" width="27.8" height="31" rx="5"/><rect class="p" x="116.3" y="13" width="27.8" height="31" rx="5"/><rect class="p" x="151.1" y="13" width="27.8" height="31" rx="5"/><rect class="p" x="185.9" y="13" width="27.8" height="31" rx="5"/><rect class="p" x="220.7" y="13" width="27.8" height="31" rx="5"/><rect class="p" x="255.4" y="13" width="27.8" height="31" rx="5"/><rect class="p" x="290.2" y="13" width="27.8" height="31" rx="5"/><rect class="pale" x="12" y="51" width="62" height="31" rx="5"/><text x="43" y="71.5" text-anchor="middle">drop</text><rect class="pale" x="81" y="51" width="84" height="31" rx="5"/><text x="123" y="71.5" text-anchor="middle">rewrite</text><rect class="pale" x="172" y="51" width="84" height="31" rx="5"/><text x="214" y="71.5" text-anchor="middle">append</text><rect class="pale" x="263" y="51" width="55" height="31" rx="5"/><text x="290.5" y="71.5" text-anchor="middle">lock</text><rect class="pale" x="12" y="89" width="32.1" height="31" rx="5"/><text x="28.1" y="109.5" text-anchor="middle">00</text><rect class="pale" x="51.1" y="89" width="32.1" height="31" rx="5"/><text x="67.2" y="109.5" text-anchor="middle">01</text><rect class="pale" x="90.2" y="89" width="32.1" height="31" rx="5"/><text x="106.3" y="109.5" text-anchor="middle">02</text><rect class="pale" x="129.4" y="89" width="32.1" height="31" rx="5"/><text x="145.4" y="109.5" text-anchor="middle">03</text><rect class="pale" x="168.5" y="89" width="32.1" height="31" rx="5"/><text x="184.6" y="109.5" text-anchor="middle">04</text><rect class="pale" x="207.6" y="89" width="32.1" height="31" rx="5"/><text x="223.7" y="109.5" text-anchor="middle">05</text><rect class="pale" x="246.8" y="89" width="32.1" height="31" rx="5"/><text x="262.8" y="109.5" text-anchor="middle">06</text><rect class="pale" x="285.9" y="89" width="32.1" height="31" rx="5"/><text x="301.9" y="109.5" text-anchor="middle">07</text></svg>
+        <h4><span class="en">70 new tokens</span><span class="zh">70 个新 token</span></h4>
+        <p><span class="en">Six for editing, and 64 that name the blocks of its context. The model reads and writes them like any other word.</span><span class="zh">6 个用来编辑，64 个用来给上下文的每一块编号。模型像读写普通文字一样读写它们。</span></p>
+      </div>
+      <div>
+        <svg class="pen" viewBox="0 0 330 140" aria-hidden="true"><rect class="p" x="6" y="30" width="21" height="25" rx="2"/><rect class="p" x="37" y="30" width="21" height="25" rx="2"/><rect class="pale" x="68" y="30" width="21" height="25" rx="2"/><rect class="p" x="99" y="30" width="21" height="25" rx="2"/><rect class="p" x="130" y="30" width="21" height="25" rx="2"/><rect class="p" x="161" y="30" width="21" height="25" rx="2"/><rect class="p" x="192" y="30" width="21" height="25" rx="2"/><rect class="p" x="223" y="30" width="21" height="25" rx="2"/><path class="red" d="M63 47L94 38"/><path d="M271 38C236 2 128 -10 82 20M91 11L81 21L95 23"/><path class="p" d="M272 43Q296 21 320 43Q296 65 272 43Z"/><circle class="f" cx="293" cy="43" r="5.5"/><rect class="p" x="6" y="104" width="21" height="25" rx="2"/><rect class="p" x="37" y="104" width="21" height="25" rx="2"/><rect class="pale" x="68" y="104" width="21" height="25" rx="2"/><rect class="p" x="99" y="104" width="21" height="25" rx="2"/><rect class="p" x="130" y="104" width="21" height="25" rx="2"/><rect class="gone" x="161" y="104" width="21" height="25" rx="2"/><rect class="gone" x="192" y="104" width="21" height="25" rx="2"/><rect class="gone" x="223" y="104" width="21" height="25" rx="2"/><path class="red" d="M63 121L94 112"/><g transform="translate(97 106) rotate(-52)"><path class="p" d="M0 0L11 -5.5H50V5.5H11Z"/><path d="M11 -5.5V5.5M43 -5.5V5.5"/><path class="f" d="M0 0L4.6 -2.3V2.3Z"/></g></svg>
+        <h4><span class="en">Two teachers</span><span class="zh">两位老师</span></h4>
+        <p><span class="en">Two teachers mark up nearly 180,000 recorded runs. One reads each run to the end and finds when a block is no longer needed. The other sees only the present, and writes the edits.</span><span class="zh">两位老师标注了近 18 万条真实运行记录。一个读完全程，找出每一块从哪一步起不再需要；另一个只看到当下，写出该做的编辑。</span></p>
+      </div>
+      <div>
+        <svg class="pen" viewBox="0 0 330 140" aria-hidden="true"><text x="0" y="12"><tspan class="en">Tasks solved</tspan><tspan class="zh">完成的任务</tspan></text><rect class="p" x="1" y="20" width="234.8" height="13"/><text x="243.8" y="32">48.3%</text><rect class="y" x="1" y="39" width="262.0" height="13"/><text x="271.0" y="51">53.9%</text><text x="0" y="94"><tspan class="en">Tokens per task</tspan><tspan class="zh">每个任务用的 token</tspan></text><rect class="p" x="1" y="102" width="262.0" height="13"/><text x="271.0" y="114">7.76M</text><rect class="y" x="1" y="121" width="167.5" height="13"/><text x="176.5" y="133">4.96M</text></svg>
+        <h4><span class="en">More solved with less</span><span class="zh">用得更少，做成更多</span></h4>
+        <p><span class="en">The same model, averaged over four agent benchmarks. In white, the software around it sums up a full context. In red, it edits its own.</span><span class="zh">同一个模型在四个 agent 基准上的平均结果。白色是上下文写满后由外部程序压缩成摘要，红色是模型自己编辑。</span></p>
+      </div>
+    </div>
+  </article>
+
+  <article class="topic">
+    <div class="words"><div>
+      <h2><span class="en">Controllable generative AI</span><span class="zh">可控生成式 AI</span></h2>
+      <p><span class="en">Although generative models now produce images and videos of remarkable quality, fine-grained control over the generated content remains fragile. This direction learns the concepts behind that content and how they depend on one another, and asks when each of them can be controlled on its own.</span><span class="zh">尽管图像和视频的生成质量非常高，对生成内容的精细控制仍然脆弱。这个方向学习内容背后的概念以及它们之间的依赖关系，并研究每个概念在什么条件下可以单独控制。</span></p>
+    </div></div>
+    <div class="example">
+      <div class="cite"><h3><a href="https://arxiv.org/abs/2611.28098">Causal Dioramas: Controllable Video Generation, Revision and Editing via Intervention</a></h3> <small>arXiv 2026, <a href="https://sanshuiii.github.io/CausalDiorama/"><span class="en">project page</span><span class="zh">项目主页</span></a></small> <button type="button" class="more" aria-expanded="false" aria-controls="more-gen"><span class="en">More papers</span><span class="zh">更多论文</span></button></div>
+      <div class="fold" id="more-gen"><div><ul data-papers="Controllable Video Generation with Provable|MEV|Learning Vision and Language Concepts"></ul></div></div>
+      <figure id="scene"></figure>
+    </div>
+  </article>
+</section>
+
+<!-- ========================== Publications ========================== -->
+<section class="view" id="publications" aria-labelledby="h-publications">
+  <h1 id="h-publications" tabindex="-1"><span class="en">Publications</span><span class="zh">论文</span></h1>
+  <figure class="shelf"><div id="shelf"></div><figcaption id="bookname"></figcaption></figure>
+  <div class="tools">
+    <div class="switch big" id="which">
+      <button type="button" aria-pressed="true" data-list="short"><span class="en">Short list</span><span class="zh">精选</span></button>
+      <button type="button" aria-pressed="false" data-list="full"><span class="en">Full list</span><span class="zh">全部</span></button>
+    </div>
+    <label class="search"><span class="en">Search</span><span class="zh">搜索</span><input type="search" id="q" autocomplete="off" spellcheck="false"></label>
+    <div class="switch" id="tags">
+      <button type="button" aria-pressed="true" data-tag=""><span class="en">All topics</span><span class="zh">全部方向</span></button>
+      <button type="button" aria-pressed="false" data-tag="c"><span class="en">Causal representation</span><span class="zh">因果表征</span></button>
+      <button type="button" aria-pressed="false" data-tag="l"><span class="en">LLMs and agents</span><span class="zh">大模型与 agent</span></button>
+      <button type="button" aria-pressed="false" data-tag="g"><span class="en">Generative AI</span><span class="zh">生成式 AI</span></button>
+      <button type="button" aria-pressed="false" data-tag="v"><span class="en">Vision and video</span><span class="zh">视觉与视频</span></button>
+    </div>
+    <p class="count" id="count" aria-live="polite"></p>
+  </div>
+  <div id="papers"></div>
+  <noscript><p>The list needs JavaScript. All papers are also on <a href="https://scholar.google.com/citations?user=3lr1jTgAAAAJ">Google Scholar</a>.</p></noscript>
+</section>
+
+<!-- ============================== About ============================= -->
+<section class="view" id="about" aria-labelledby="h-about">
+  <h1 id="h-about" tabindex="-1"><span class="en">About</span><span class="zh">关于</span></h1>
+  <div class="bio">
+    <div>
+    <h2><span class="en">Positions and education</span><span class="zh">经历</span></h2>
+    <dl>
+      <div data-place="both"><dt><span class="en">2025 to now</span><span class="zh">2025 至今</span></dt><dd><span class="en">Research Scientist, MBZUAI and Carnegie Mellon University</span><span class="zh">MBZUAI 与卡内基梅隆大学，研究科学家</span></dd></div>
+      <div data-place="abudhabi"><dt>2021–2024</dt><dd><span class="en">Postdoctoral Research Fellow, MBZUAI and Carnegie Mellon University, supervised by <a href="https://www.andrew.cmu.edu/user/kunz1/">Prof. Kun Zhang</a></span><span class="zh">MBZUAI 与卡内基梅隆大学，博士后，合作导师为<a class="whole" href="https://www.andrew.cmu.edu/user/kunz1/">张坤教授</a></span></dd></div>
+      <div data-place="beijing"><dt>2016–2021</dt><dd><span class="en">PhD, Department of Automation, Tsinghua University, advised by <a href="http://www.au.tsinghua.edu.cn/info/1110/1583.htm">Prof. Jie Zhou</a> and <a href="http://ivg.au.tsinghua.edu.cn/Jiwen_Lu/">Prof. Jiwen Lu</a></span><span class="zh">清华大学自动化系，博士，导师为<a class="whole" href="http://www.au.tsinghua.edu.cn/info/1110/1583.htm">周杰教授</a>和<a class="whole" href="http://ivg.au.tsinghua.edu.cn/Jiwen_Lu/">鲁继文教授</a></span></dd></div>
+      <div data-place="beijing"><dt>2012–2016</dt><dd><span class="en">Bachelor's degree in Automation, Tsinghua University</span><span class="zh">清华大学自动化系，本科</span></dd></div>
+    </dl>
+      <p class="write"><a href="mailto:guangyichen1994@gmail.com">guangyichen1994@gmail.com</a></p>
+    </div>
+    <figure class="earth"><div id="globe" tabindex="0" role="img" aria-label="A globe with Beijing, Abu Dhabi and Pittsburgh. Arrow keys turn it." data-keys></div></figure>
+  </div>
+  <div class="facts">
+    <div>
+    <h2><span class="en">Honors</span><span class="zh">荣誉</span></h2>
+    <dl>
+      <div><dt>2026</dt><dd><span class="en">IEEE BigData Rising Star</span><span class="zh">IEEE BigData Rising Star</span></dd></div>
+      <div><dt>2025, 2026</dt><dd><span class="en">World's Top 2% Scientists, Stanford and Elsevier list</span><span class="zh">全球前 2% 顶尖科学家（斯坦福大学与 Elsevier 榜单）</span></dd></div>
+      <div><dt>2020</dt><dd><span class="en">Jiang Zhen Scholarship, Tsinghua University</span><span class="zh">清华大学蒋震奖学金</span></dd></div>
+      <div><dt>2020</dt><dd><span class="en">Second place, Semi-Supervised Recognition Challenge, FGVC7 at CVPR 2020</span><span class="zh">CVPR 2020 FGVC7 半监督识别挑战赛第二名</span></dd></div>
+      <div><dt>2013, 2014</dt><dd><span class="en">National Encouragement Scholarship, Ministry of Education of China</span><span class="zh">国家励志奖学金（教育部）</span></dd></div>
+    </dl>
+    <h2><span class="en">Service</span><span class="zh">学术服务</span></h2>
+    <dl>
+      <div><dt><span class="en">Area chair</span><span class="zh">领域主席</span></dt><dd><span class="en">NeurIPS 2026, ICLR 2026 and 2027, ICML 2026 and 2027, AAAI 2027, UAI 2027, ACL Rolling Review 2026</span><span class="zh">NeurIPS 2026，ICLR 2026、2027，ICML 2026、2027，AAAI 2027，UAI 2027，ACL Rolling Review 2026</span></dd></div>
+      <div><dt><span class="en">Guest editor</span><span class="zh">客座编辑</span></dt><dd><span class="en">Electronics, special issue on <a href="https://www.mdpi.com/journal/electronics/special_issues/VK2DRL7HRI">Causal and Structured Representations for Trustworthy and Interpretable AI</a></span><span class="zh">Electronics 期刊特刊，<a href="https://www.mdpi.com/journal/electronics/special_issues/VK2DRL7HRI">面向可信与可解释 AI 的因果与结构化表征</a></span></dd></div>
+      <div><dt><span class="en">Publicity chair</span><span class="zh">宣传主席</span></dt><dd><span class="en">Conference on Causal Learning and Reasoning (CLeaR) 2023</span><span class="zh">因果学习与推理会议（CLeaR）2023</span></dd></div>
+      <div><dt><span class="en">Co-organizer</span><span class="zh">组织者</span></dt><dd>
+        <p><span class="en"><a href="https://srl4llm.github.io/">Tutorial on Structured Representation Learning for LLMs</a>, AAAI 2026</span><span class="zh"><a href="https://srl4llm.github.io/">大语言模型结构化表征学习教程</a>，AAAI 2026</span></p>
+        <p><span class="en">Workshop on Causal Representation Learning, <a href="https://crl-community.github.io/neurips24.html">NeurIPS 2024</a> and <a href="https://crl-community.github.io/icdm24.html">ICDM 2024</a></span><span class="zh">因果表征学习研讨会，<a href="https://crl-community.github.io/neurips24.html">NeurIPS 2024</a> 和 <a href="https://crl-community.github.io/icdm24.html">ICDM 2024</a></span></p>
+        <p><span class="en"><a href="http://ivg.au.tsinghua.edu.cn/him19/">Workshop on Human Identification in Multimedia</a>, ICME 2019</span><span class="zh"><a href="http://ivg.au.tsinghua.edu.cn/him19/">多媒体中的人物识别研讨会</a>，ICME 2019</span></p>
+      </dd></div>
+      <div><dt><span class="en">Reviewer</span><span class="zh">审稿</span></dt><dd>CVPR, ICCV, ECCV, NeurIPS, ICML, ICLR, AAAI, TPAMI, TIP, IJCV, TNNLS, TMM, TCSVT</dd></div>
+    </dl>
+    </div>
+    <div>
+    <h2><span class="en">Talks</span><span class="zh">报告</span></h2>
+    <dl>
+      <div><dt>2026</dt><dd>
+        <p><span class="en">BIRS workshop on <a href="https://www.birs.ca/events/2026/5-day-workshops/26w5622">Identifiable Representation Learning</a>, Banff, causal representation learning for temporal dynamics <span class="whole">(<a href="https://www.birs.ca/events/2026/5-day-workshops/26w5622/videos/watch/202610201035-Chen.html">video</a>)</span></span><span class="zh">BIRS <a href="https://www.birs.ca/events/2026/5-day-workshops/26w5622">可辨识表征学习研讨会</a>（加拿大班夫），面向时序动态的因果表征学习<span class="whole">（<a href="https://www.birs.ca/events/2026/5-day-workshops/26w5622/videos/watch/202610201035-Chen.html">视频</a>）</span></span></p>
+        <p><span class="en">AAAI tutorial, <a href="https://srl4llm.github.io/">structured representation learning for LLMs</a> <span class="whole">(<a href="https://srl4llm.github.io/files/AAAI26TH14SRL.pdf">slides</a>)</span></span><span class="zh">AAAI 教程，<a href="https://srl4llm.github.io/">大语言模型结构化表征学习</a><span class="whole">（<a href="https://srl4llm.github.io/files/AAAI26TH14SRL.pdf">幻灯片</a>）</span></span></p>
+      </dd></div>
+      <div><dt>2025</dt><dd>
+        <p><span class="en">HKU, CUHK, HKUST and HKBU, causal representation learning</span><span class="zh">香港大学、香港中文大学、香港科技大学和香港浸会大学，因果表征学习</span></p>
+        <p><span class="en">UC San Diego, causal representation learning and trustworthy AI <span class="whole">(<a href="https://docs.google.com/presentation/d/1FbqKxVXpwq6tDamWyx1ol_H6Omx5bqvJ/edit?usp=drive_link&amp;ouid=104705358491780464889&amp;rtpof=true&amp;sd=true">slides</a>)</span></span><span class="zh">加州大学圣迭戈分校，因果表征学习与可信 AI<span class="whole">（<a href="https://docs.google.com/presentation/d/1FbqKxVXpwq6tDamWyx1ol_H6Omx5bqvJ/edit?usp=drive_link&amp;ouid=104705358491780464889&amp;rtpof=true&amp;sd=true">幻灯片</a>）</span></span></p>
+        <p><span class="en">City University of Hong Kong</span><span class="zh">香港城市大学</span></p>
+        <p><span class="en">NTU and NUS, causal representation in visual understanding <span class="whole">(<a href="https://docs.google.com/presentation/d/19CWe26XWibsuqw-MVU49WdS-kz2M6MAJ/edit?usp=drive_link&amp;ouid=104705358491780464889&amp;rtpof=true&amp;sd=true">slides</a>)</span></span><span class="zh">南洋理工大学和新加坡国立大学，视觉理解中的因果表征<span class="whole">（<a href="https://docs.google.com/presentation/d/19CWe26XWibsuqw-MVU49WdS-kz2M6MAJ/edit?usp=drive_link&amp;ouid=104705358491780464889&amp;rtpof=true&amp;sd=true">幻灯片</a>）</span></span></p>
+      </dd></div>
+      <div><dt>2024</dt><dd>
+        <p><span class="en">Swarma Club, causal representation learning <span class="whole">(<a href="files/Causal%20Representation%20Learning.pdf">slides</a>)</span></span><span class="zh">集智俱乐部，因果表征学习<span class="whole">（<a href="files/Causal%20Representation%20Learning.pdf">幻灯片</a>）</span></span></p>
+        <p><span class="en">Pacific Causal Inference Conference, causal representation learning for video understanding <span class="whole">(<a href="files/Causal%20Representation%20Learning%20for%20Video%20Understanding%20(PCIC).pdf">slides</a>)</span></span><span class="zh">太平洋因果推断大会（PCIC），面向视频理解的因果表征学习<span class="whole">（<a href="files/Causal%20Representation%20Learning%20for%20Video%20Understanding%20(PCIC).pdf">幻灯片</a>）</span></span></p>
+        <p><span class="en">VALSE, prompt learning and visual context <span class="whole">(<a href="files/Prompt%20Learning%20valse%20talk.pdf">slides</a>)</span></span><span class="zh">VALSE，提示学习与视觉上下文<span class="whole">（<a href="files/Prompt%20Learning%20valse%20talk.pdf">幻灯片</a>）</span></span></p>
+      </dd></div>
+    </dl>
+    <h2><span class="en">Teaching assistant</span><span class="zh">助教</span></h2>
+    <dl>
+      <div><dt>MBZUAI</dt><dd>
+        <p><span class="en">ML803 Advanced Probabilistic and Statistical Inference, spring and fall 2023, spring 2024</span><span class="zh">ML803 高级概率与统计推断，2023 春、2023 秋、2024 春</span></p>
+        <p><span class="en">ML703 Probabilistic and Statistical Inference, fall 2021, spring and fall 2022</span><span class="zh">ML703 概率与统计推断，2021 秋、2022 春、2022 秋</span></p>
+      </dd></div>
+      <div><dt><span class="en">Tsinghua</span><span class="zh">清华大学</span></dt><dd>
+        <p><span class="en">Numerical Analysis and Algorithm, 2019</span><span class="zh">数值分析与算法，2019</span></p>
+        <p><span class="en">Analog Electronic Technology Foundation, 2018 and 2019</span><span class="zh">模拟电子技术基础，2018、2019</span></p>
+      </dd></div>
+    </dl>
     </div>
   </div>
 </section>
 
- <section class="section publications" data-section="section3">
-  <div class="container">
-    <div class="section-heading">
-      <h2>Publications</h2>
-      <div class="line-dec"></div>
-
-      <div class="left">
-        <p>
-          Selected papers are shown by default. Please see
-          <a href="https://scholar.google.com/citations?hl=zh-CN&user=3lr1jTgAAAAJ">Google Scholar</a>
-          for the complete publication list.
-        </p>
-      </div>
-
-      <div class="left">
-        <button id="toggle-publications-btn" style="float: right; margin-bottom: 15px;">
-          Show Full List
-        </button>
-
-        <!-- Selective Papers -->
-        <div id="selective-publications">
-          <ul id="selective-list">
-            <li style="margin: 5px;">
-              Peiyuan Zhu, Shaoan Xie, Yifan Shen, Wen Tian, Zijian Li, <b>Guangyi Chen</b>, Kun Zhang,
-              <a href="https://arxiv.org/abs/2610.38241">MEV: A Multi-Event Video Dataset for Long-Take Generation</a>,
-              <em>Fortieth Conference on Neural Information Processing Systems (<strong>NeurIPS</strong>), Evaluations and Datasets Track</em>, 2026.
-              <a href="https://mev-dataset.github.io/">[Project Page]</a>
-            </li>
-
-            <li style="margin: 5px;">
-              Xiangchen Song, Zhenhao Chen, Lingjing Kong, Shaoan Xie, Xinshuai Dong, <b>Guangyi Chen</b>, Kun Zhang,
-              <a href="https://arxiv.org/abs/2607.00368">Deployment-Memory LLM Test-Time Training Should Require Behavioral Evidence Beyond Perplexity</a>,
-              <em>Fortieth Conference on Neural Information Processing Systems (<strong>NeurIPS</strong>), Position Paper Track</em>, 2026.
-            </li>
-
-            <li style="margin: 5px;">
-              Zongfang Liu, Jinghui Zhang, Zijian Ma, <b>Guangyi Chen</b>, Xin Yuan,
-              <a href="https://arxiv.org/abs/2606.15716">How to Score Experts for One-Shot MoE Expert Pruning: A Systematic Formulation and Selection Principle</a>,
-              <em>Findings of the Conference on Empirical Methods in Natural Language Processing (<strong>EMNLP Findings</strong>)</em>, 2026.
-            </li>
-
-            <li style="margin: 5px;">
-              Yunlong Deng, Boyang Sun, Yan Li, Zeyu Tang, Lingjing Kong, Kun Zhang, <b>Guangyi Chen</b>,
-              <a href="https://arxiv.org/pdf/2510.08222">Selection, Reflection and Self-Refinement: Revisit Reasoning Tasks via a Causal Lens</a>,
-              <em>International Conference on Learning Representations (<strong>ICLR</strong>)</em>, 2026.
-              <a href="https://github.com/dengyl20/SR2">[Code]</a>
-            </li>
-
-            <li style="margin: 5px;">
-              <b>Guangyi Chen</b>*, Yunlong Deng*, Peiyuan Zhu*, Yan Li*, Yifan Shen, Zijian Li, Kun Zhang,
-              <a href="https://arxiv.org/abs/2510.14049">CausalVerse: Benchmarking Causal Representation Learning with Configurable High-Fidelity Simulations</a>,
-              <em>Thirty-ninth Conference on Neural Information Processing Systems (<strong>NeurIPS</strong>)</em>, 2025,
-              <strong style="color: #8c363e;">Spotlight</strong>.
-              <a href="https://causal-verse.github.io/">[Project Page]</a>
-              <a href="https://huggingface.co/CausalVerse">[Datasets]</a>
-              <a href="https://github.com/CausalVerse/CausalVerseBenchmark">[Code]</a>
-            </li>
-
-            <li style="margin: 5px;">
-              Yunlong Deng*, <b>Guangyi Chen</b>*, Tianpei Gu, Lingjing Kong, Yan Li, Zeyu Tang, Kun Zhang,
-              <a href="https://arxiv.org/pdf/2510.10487">Towards Self-Refinement of Vision-Language Models with Triangular Consistency</a>,
-              <em>Thirty-ninth Conference on Neural Information Processing Systems (<strong>NeurIPS</strong>)</em>, 2025.
-              <a href="https://github.com/dengyl20/SRF-LLaVA-1.5">[Code]</a>
-            </li>
-
-            <li style="margin: 5px;">
-              Shaoan Xie*, Lingjing Kong*, Yujia Zheng, Zeyu Tang, Eric P. Xing, <b>Guangyi Chen</b>, Kun Zhang,
-              <a href="https://openreview.net/pdf?id=hUHRTaTfvZ">Learning Vision and Language Concepts for Controllable Image Generation</a>,
-              <em>International Conference on Machine Learning (<strong>ICML</strong>)</em>, 2025.
-            </li>
-
-            <li style="margin: 5px;">
-              Shaoan Xie*, Lingjing Kong*, Yujia Zheng, Yu Yao, Zeyu Tang, Eric P. Xing, <b>Guangyi Chen</b>, Kun Zhang,
-              <a href="https://arxiv.org/abs/2507.22264">SmartCLIP: Modular Vision-Language Alignment with Identification Guarantees</a>,
-              <em>IEEE/CVF Conference on Computer Vision and Pattern Recognition (<strong>CVPR</strong>)</em>, 2025,
-              <strong style="color: #8c363e;">Highlight</strong>.
-            </li>
-
-            <li style="margin: 5px;">
-              Zijian Li*, Yifan Shen*, Kaitao Zheng, Ruichu Cai, Xiangchen Song, Mingming Gong, <b>Guangyi Chen</b>, Kun Zhang,
-              <a href="https://arxiv.org/pdf/2405.15325">On the Identification of Temporal Causal Representation with Instantaneous Dependence</a>,
-              <em>The Thirteenth International Conference on Learning Representations (<strong>ICLR</strong>)</em>, 2025,
-              <strong style="color: #8c363e;">Oral</strong>.
-            </li>
-
-            <li style="margin: 5px;">
-              Zijian Li, Zunhong Xu, Ruichu Cai, Zhenhui Yang, Yuguang Yan, Zhifeng Hao, <b>Guangyi Chen</b>, Kun Zhang,
-              <em>Identifying Semantic Component for Robust Molecular Property Prediction</em>,
-              <em>IEEE Transactions on Pattern Analysis and Machine Intelligence (<strong>TPAMI</strong>)</em>, 2025.
-            </li>
-
-            <li style="margin: 5px;">
-              Lingjing Kong*, <b>Guangyi Chen</b>*, Petar Stojanov, Haoxuan Li, Eric P. Xing, Kun Zhang,
-              <a href="https://arxiv.org/pdf/2501.09163">Towards Understanding Extrapolation: a Causal Lens</a>,
-              <em>Thirty-eighth Conference on Neural Information Processing Systems (<strong>NeurIPS</strong>)</em>, 2024.
-              <a href="https://github.com/Lingjing-Kong/extrapolation_experiments">[Code]</a>
-            </li>
-
-            <li style="margin: 5px;">
-              <b>Guangyi Chen</b>*, Yifan Shen*, Zhenhao Chen*, Xiangchen Song, Yuewen Sun, Weiran Yao, Xiao Liu, Kun Zhang,
-              <a href="https://arxiv.org/abs/2401.14535">CaRiNG: Learning Temporal Causal Representation under Non-Invertible Generation Process</a>,
-              <em>International Conference on Machine Learning (<strong>ICML</strong>)</em>, 2024.
-              <a href="https://github.com/sanshuiii/CaRiNG">[Code]</a>
-            </li>
-
-            <li style="margin: 5px;">
-              Yuke Li*, <b>Guangyi Chen</b>*, Ben Abramowitz, Stefano Anzellotti, Donglai Wei,
-              <a href="https://arxiv.org/abs/2402.12706">Learning Causal Domain-Invariant Temporal Dynamics for Few-Shot Action Recognition</a>,
-              <em>International Conference on Machine Learning (<strong>ICML</strong>)</em>, 2024.
-            </li>
-
-            <li style="margin: 5px;">
-              Sheng Zhang, Muzammal Naseer, <b>Guangyi Chen</b>, Zhiqiang Shen, Salman Khan, Kun Zhang, Fahad Khan,
-              <a href="https://arxiv.org/pdf/2308.12960.pdf">Towards Realistic Zero-Shot Classification via Self Structural Semantic Alignment</a>,
-              <em>Thirty-Eighth AAAI Conference on Artificial Intelligence (<strong>AAAI</strong>)</em>, 2024,
-              <strong style="color: #8c363e;">Oral</strong>.
-              <a href="https://github.com/sheng-eatamath/S3A">[Code]</a>
-            </li>
-
-            <li style="margin: 5px;">
-              <b>Guangyi Chen</b>*, Yuke Li*, Xiao Liu, Zijian Li, Eman Al Suradi, Donglai Wei, Kun Zhang,
-              <a href="https://openreview.net/pdf?id=Cu5wJa5LGO">LLCP: Learning Latent Causal Processes for Reasoning-based Video Question Answer</a>,
-              <em>The Twelfth International Conference on Learning Representations (<strong>ICLR</strong>)</em>, 2024.
-              <a href="https://github.com/CHENGY12/LLCP">[Code]</a>
-            </li>
-
-            <li style="margin: 5px;">
-              Zijian Li, Ruichu Cai, <b>Guangyi Chen</b>, Boyang Sun, Zhifeng Hao, Kun Zhang,
-              <a href="https://arxiv.org/pdf/2310.04723.pdf">Subspace Identification for Multi-Source Domain Adaptation</a>,
-              <em>Thirty-seventh Conference on Neural Information Processing Systems (<strong>NeurIPS</strong>)</em>, 2023,
-              <strong style="color: #8c363e;">Spotlight</strong>.
-              <a href="https://github.com/jozerozero/Subspace_Identification">[Code]</a>
-            </li>
-
-            <li style="margin: 5px;">
-              <b>Guangyi Chen</b>*, Xiao Liu*, Guangrun Wang, Kun Zhang, Philip H.S. Torr, Xiao-Ping Zhang, Yansong Tang,
-              <a href="https://arxiv.org/pdf/2308.08414.pdf">Tem-adapter: Adapting Image-Text Pretraining for Video Question Answer</a>,
-              <em>IEEE International Conference on Computer Vision (<strong>ICCV</strong>)</em>, 2023.
-              <a href="https://github.com/XLiu443/Tem-adapter">[Code]</a>
-            </li>
-
-            <li style="margin: 5px;">
-              <b>Guangyi Chen</b>*, Zhenhao Chen*, Shunxing Fan, Kun Zhang,
-              <a href="https://openaccess.thecvf.com/content/CVPR2023/papers/Chen_Unsupervised_Sampling_Promoting_for_Stochastic_Human_Trajectory_Prediction_CVPR_2023_paper.pdf">Unsupervised Sampling Promoting for Stochastic Human Trajectory Prediction</a>,
-              <em>IEEE/CVF Conference on Computer Vision and Pattern Recognition (<strong>CVPR</strong>)</em>, 2023.
-              <a href="https://github.com/viewsetting/Unsupervised_sampling_promoting">[Code]</a>
-            </li>
-
-            <li style="margin: 5px;">
-              Lingjing Kong*, Martin Q. Ma*, <b>Guangyi Chen</b>, Eric P. Xing, Yuejie Chi, Louis-Philippe Morency, Kun Zhang,
-              <a href="https://arxiv.org/abs/2306.04898">Understanding Masked Autoencoders via Hierarchical Latent Variable Models</a>,
-              <em>IEEE/CVF Conference on Computer Vision and Pattern Recognition (<strong>CVPR</strong>)</em>, 2023,
-              <strong style="color: #8c363e;">Highlight</strong>.
-            </li>
-
-            <li style="margin: 5px;">
-              <b>Guangyi Chen</b>, Weiran Yao, Xiangchen Song, Xinyue Li, Yongming Rao, Kun Zhang,
-              <a href="https://arxiv.org/pdf/2210.01253.pdf">PLOT: Prompt Learning with Optimal Transport for Vision-Language Models</a>,
-              <em>The Eleventh International Conference on Learning Representations (<strong>ICLR</strong>)</em>, 2023,
-              <strong style="color: #8c363e;">Spotlight</strong>.
-              <a href="https://github.com/CHENGY12/PLOT/">[Code]</a>
-            </li>
-
-            <li style="margin: 5px;">
-              Qiaosong Chu, Shuyan Li, <b>Guangyi Chen</b>, Kai Li, Xiu Li,
-              <a href="https://arxiv.org/pdf/2301.04265.pdf">Adversarial Alignment for Source Free Object Detection</a>,
-              <em>Thirty-Seventh AAAI Conference on Artificial Intelligence (<strong>AAAI</strong>)</em>, 2023,
-              <strong style="color: #8c363e;">Oral</strong>.
-              <a href="https://github.com/ChuQiaosong/AASFOD">[Code]</a>
-            </li>
-
-
-            <li style="margin: 5px;">
-              Tianpei Gu*, <b>Guangyi Chen</b>*, Junlong Li, Chunze Lin, Yongming Rao, Jie Zhou, Jiwen Lu,
-              <a href="https://arxiv.org/pdf/2203.13777.pdf">Stochastic Trajectory Prediction via Motion Indeterminacy Diffusion</a>,
-              <em>IEEE/CVF Conference on Computer Vision and Pattern Recognition (<strong>CVPR</strong>)</em>, 2022.
-              <a href="https://github.com/gutianpei/MID">[Code]</a>
-            </li>
-
-            <li style="margin: 5px;">
-              Yongming Rao, Wenliang Zhao, <b>Guangyi Chen</b>, Yansong Tang, Zheng Zhu, Guan Huang, Jie Zhou, Jiwen Lu,
-              <a href="https://arxiv.org/pdf/2112.01518.pdf">DenseCLIP: Language-Guided Dense Prediction with Context-Aware Prompting</a>,
-              <em>IEEE/CVF Conference on Computer Vision and Pattern Recognition (<strong>CVPR</strong>)</em>, 2022.
-              <a href="https://github.com/raoyongming/DenseCLIP">[Code]</a>
-            </li>
-
-            <li style="margin: 5px;">
-              Weiran Yao, <b>Guangyi Chen</b>, Kun Zhang,
-              <a href="https://arxiv.org/pdf/2210.13647.pdf">Temporally Disentangled Representation Learning</a>,
-              <em>Thirty-sixth Conference on Neural Information Processing Systems (<strong>NeurIPS</strong>)</em>, 2022.
-              <a href="https://www.catalyzex.com/paper/arxiv:2210.13647/code">[Code]</a>
-            </li>
-
-            <li style="margin: 5px;">
-              Jinglin Xu*, <b>Guangyi Chen</b>*, Nuoxing Zhou, Wei-Shi Zheng, Jiwen Lu,
-              <a href="https://ieeexplore.ieee.org/document/9751384/">Probabilistic Temporal Modeling for Unintentional Action Localization</a>,
-              <em>IEEE Transactions on Image Processing (<strong>TIP</strong>)</em>, 2022.
-            </li>
-
-            <li style="margin: 5px;">
-              Jinglin Xu*, <b>Guangyi Chen</b>*, Jiwen Lu, Jie Zhou,
-              <a href="https://ieeexplore.ieee.org/document/9758637/">Unintentional Action Localization via Counterfactual Examples</a>,
-              <em>IEEE Transactions on Image Processing (<strong>TIP</strong>)</em>, 2022.
-            </li>
-
-            <li style="margin: 5px;">
-              <b>Guangyi Chen</b>, Junlong Li, Nuoxing Zhou, Liangliang Ren, Jiwen Lu,
-              <a href="https://arxiv.org/pdf/2107.14204.pdf">Personalized Trajectory Prediction via Distribution Discrimination</a>,
-              <em>IEEE International Conference on Computer Vision (<strong>ICCV</strong>)</em>, 2021.
-              <a href="https://github.com/CHENGY12/DisDis">[Code]</a>
-            </li>
-
-            <li style="margin: 5px;">
-              <b>Guangyi Chen</b>, Junlong Li, Jiwen Lu, Jie Zhou,
-              <a href="https://arxiv.org/pdf/2107.14202.pdf">Human Trajectory Prediction via Counterfactual Analysis</a>,
-              <em>IEEE International Conference on Computer Vision (<strong>ICCV</strong>)</em>, 2021.
-              <a href="https://github.com/CHENGY12/CausalHTP">[Code]</a>
-            </li>
-
-            <li style="margin: 5px;">
-              Yongming Rao*, <b>Guangyi Chen</b>*, Jiwen Lu, Jie Zhou,
-              <a href="https://arxiv.org/abs/2108.08728">Counterfactual Attention Learning for Fine-Grained Visual Categorization and Re-identification</a>,
-              <em>IEEE International Conference on Computer Vision (<strong>ICCV</strong>)</em>, 2021.
-              <a href="https://github.com/raoyongming/CAL">[Code]</a>
-            </li>
-
-            <li style="margin: 5px;">
-              <b>Guangyi Chen</b>, Yuhao Lu, Jiwen Lu, Jie Zhou,
-              <a href="https://www.ecva.net/papers/eccv_2020/papers_ECCV/papers/123530630.pdf">Deep Credible Metric Learning for Unsupervised Domain Adaptation Person Re-identification</a>,
-              <em>Proceedings of the European Conference on Computer Vision (<strong>ECCV</strong>)</em>, 2020.
-            </li>
-
-            <li style="margin: 5px;">
-              <b>Guangyi Chen</b>*, Yongming Rao*, Jiwen Lu, Jie Zhou,
-              <a href="https://www.ecva.net/papers/eccv_2020/papers_ECCV/papers/123530647.pdf">Temporal Coherence or Temporal Motion: Which is More Critical for Video-based Person Re-identification?</a>,
-              <em>Proceedings of the European Conference on Computer Vision (<strong>ECCV</strong>)</em>, 2020.
-            </li>
-
-            <li style="margin: 5px;">
-              <b>Guangyi Chen</b>, Tianpei Gu, Jiwen Lu, Jin-An Bao, Jie Zhou,
-              <a href="https://arxiv.org/abs/2108.05340">Person Re-identification via Attention Pyramid</a>,
-              <em>IEEE Transactions on Image Processing (<strong>TIP</strong>)</em>, 2021.
-              <a href="https://github.com/CHENGY12/APNet">[Code]</a>
-            </li>
-
-            <li style="margin: 5px;">
-              <b>Guangyi Chen</b>, Jiwen Lu, Ming Yang, Jie Zhou,
-              <a href="https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9099320">Learning Recurrent 3D Attention for Video-based Person Re-identification</a>,
-              <em>IEEE Transactions on Image Processing (<strong>TIP</strong>)</em>, 2020.
-            </li>
-
-            <li style="margin: 5px;">
-              <b>Guangyi Chen</b>, Tianren Zhang, Jiwen Lu, Jie Zhou,
-              <a href="https://openaccess.thecvf.com/content_ICCV_2019/papers/Chen_Deep_Meta_Metric_Learning_ICCV_2019_paper.pdf">Deep Meta Metric Learning</a>,
-              <em>IEEE International Conference on Computer Vision (<strong>ICCV</strong>)</em>, 2019.
-              <a href="https://github.com/CHENGY12/DMML">[Code]</a>
-            </li>
-
-            <li style="margin: 5px;">
-              <b>Guangyi Chen</b>, Chunze Lin, Liangliang Ren, Jiwen Lu, Jie Zhou,
-              <a href="https://openaccess.thecvf.com/content_ICCV_2019/papers/Chen_Self-Critical_Attention_Learning_for_Person_Re-Identification_ICCV_2019_paper.pdf">Self-Critical Attention Learning for Person Re-identification</a>,
-              <em>IEEE International Conference on Computer Vision (<strong>ICCV</strong>)</em>, 2019.
-            </li>
-
-            <li style="margin: 5px;">
-              <b>Guangyi Chen</b>, Jiwen Lu, Ming Yang, Jie Zhou,
-              <a href="https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=8675957">Spatial-Temporal Attention-aware Learning for Video-based Person Re-identification</a>,
-              <em>IEEE Transactions on Image Processing (<strong>TIP</strong>)</em>, 2019,
-              <strong style="color: #8c363e;">Featured Article</strong>.
-            </li>
-          </ul>
-        </div>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-        <!-- Full List -->
-        <div id="full-publications" style="display: none;">
-          <ul id="full-list">
-
-
-            <li style="margin: 5px;">
-              Shiyi Zhang, Yansong Tang, Tianrui Zhu, Sule Bai, <b>Guangyi Chen</b>, Lei Chen, Junle Wang, Jiwen Lu,
-              <a href="https://doi.org/10.1109/tpami.2026.3756994">Narrative Action Evaluation with Contrastive Text Generation</a>,
-              <em>IEEE Transactions on Pattern Analysis and Machine Intelligence (<strong>TPAMI</strong>)</em>, 2026.
-            </li>
-
-            <li style="margin: 5px;">
-              Peiyuan Zhu, Shaoan Xie, Yifan Shen, Wen Tian, Zijian Li, <b>Guangyi Chen</b>, Kun Zhang,
-              <a href="https://arxiv.org/abs/2610.38241">MEV: A Multi-Event Video Dataset for Long-Take Generation</a>,
-              <em>Fortieth Conference on Neural Information Processing Systems (<strong>NeurIPS</strong>), Evaluations and Datasets Track</em>, 2026.
-              <a href="https://mev-dataset.github.io/">[Project Page]</a>
-            </li>
-
-            <li style="margin: 5px;">
-              Xiangchen Song, Zhenhao Chen, Lingjing Kong, Shaoan Xie, Xinshuai Dong, <b>Guangyi Chen</b>, Kun Zhang,
-              <a href="https://arxiv.org/abs/2607.00368">Deployment-Memory LLM Test-Time Training Should Require Behavioral Evidence Beyond Perplexity</a>,
-              <em>Fortieth Conference on Neural Information Processing Systems (<strong>NeurIPS</strong>), Position Paper Track</em>, 2026.
-            </li>
-
-            <li style="margin: 5px;">
-              Zongfang Liu, Jinghui Zhang, Zijian Ma, <b>Guangyi Chen</b>, Xin Yuan,
-              <a href="https://arxiv.org/abs/2606.15716">How to Score Experts for One-Shot MoE Expert Pruning: A Systematic Formulation and Selection Principle</a>,
-              <em>Findings of the Conference on Empirical Methods in Natural Language Processing (<strong>EMNLP Findings</strong>)</em>, 2026.
-            </li>
-
-            <li style="margin: 5px;">
-              Zongfang Liu, <b>Guangyi Chen</b>, Yifan Shen, Shengkun Tang, Huan Wang, Xin Yuan,
-              <a href="https://arxiv.org/abs/2603.18492">AIMER: Calibration-Free Task-Agnostic MoE Expert Pruning</a>,
-              <em>Findings of the Conference on Empirical Methods in Natural Language Processing (<strong>EMNLP Findings</strong>)</em>, 2026.
-              <a href="https://zongfangliu.github.io/AIMER_Web/">[Project Page]</a>
-            </li>
-
-            <li style="margin: 5px;">
-              Peiyuan Zhu, Shaoan Xie, Zijian Li, Yifan Shen, Namrata Deka, Harsh Shrivastava, <b>Guangyi Chen</b>, Kun Zhang,
-              <a href="https://arxiv.org/abs/2607.00858">MoVA: Learning Asymmetric Dual Projections for Modular Long Video-Text Alignment</a>,
-              <em>Proceedings of the European Conference on Computer Vision (<strong>ECCV</strong>)</em>, 2026.
-            </li>
-
-            <li style="margin: 5px;">
-              Lingjing Kong*, Shaoan Xie*, <b>Guangyi Chen</b>, Yuewen Sun, Xiangchen Song, Kun Zhang,
-              <a href="https://arxiv.org/abs/2512.10720">Beyond the Black Box: Identifiable Interpretation and Control in Generative Models via Causal Minimality</a>,
-              <em>Proceedings of the European Conference on Computer Vision (<strong>ECCV</strong>)</em>, 2026.
-            </li>
-
-            <li style="margin: 5px;">
-              Minghao Fu, Biwei Huang, Zijian Li, Yujia Zheng, Ignavier Ng, <b>Guangyi Chen</b>, Yingyao Hu, Kun Zhang,
-              <a href="https://arxiv.org/abs/2501.12500">Learning General Causal Structures with Hidden Dynamic Process for Climate Analysis</a>,
-              <em>International Conference on Machine Learning (<strong>ICML</strong>)</em>, 2026.
-            </li>
-
-            <li style="margin: 5px;">
-              Lingjing Kong*, Xin Liu*, <b>Guangyi Chen</b>, Martin Q. Ma, Xiangchen Song, Yuekai Sun, Mikhail Yurochkin, Taylor W. Killian, Ruslan Salakhutdinov, Kun Zhang, Eric P. Xing, Zhengzhong Liu,
-              <a href="https://arxiv.org/abs/2606.18089">From Reasoning Traces to Reusable Modules: Understanding Compositional Generalization in Language Model Reasoning</a>,
-              <em>International Conference on Machine Learning (<strong>ICML</strong>)</em>, 2026.
-            </li>
-
-            <li style="margin: 5px;">
-              Fan Feng*, Yujia Zheng*, Minghao Fu, Yongqiang Chen, <b>Guangyi Chen</b>, Kevin Patrick Murphy, Biwei Huang, Kun Zhang,
-              <a href="https://arxiv.org/abs/2607.04409">Learning Task-Sufficient World Models by Synergizing Agentic Exploration and Structured Modeling</a>,
-              <em>International Conference on Machine Learning (<strong>ICML</strong>)</em>, 2026.
-            </li>
-            <li style="margin: 5px;">
-              Shaoan Xie*, Lingjing Kong*, Xiangchen Song, Xinshuai Dong, <b>Guangyi Chen</b>, Eric P. Xing, Kun Zhang,
-              <a href="https://arxiv.org/abs/2510.01544">Advancing Reasoning in Diffusion Language Models with Denoising Process Rewards</a>,
-              <em>Annual Conference of the Association for Computational Linguistics (<strong>ACL</strong>)</em>, 2026.
-            </li>
-
-            <li style="margin: 5px;">
-              Lingjing Kong, Shaoan Xie, Yang Jiao, Yetian Chen, Yanhui Guo, Simone Shao, Yan Gao, <b>Guangyi Chen</b>, Kun Zhang,
-              <a href="https://arxiv.org/abs/2512.10669">Learning by Analogy: A Causal Framework for Composition Generalization</a>,
-              <em>IEEE/CVF Conference on Computer Vision and Pattern Recognition (<strong>CVPR</strong>)</em>, 2026.
-            </li>
-
-            <li style="margin: 5px;">
-              Yunlong Deng, Boyang Sun, Yan Li, Zeyu Tang, Lingjing Kong, Kun Zhang, <b>Guangyi Chen</b>,
-              <a href="https://arxiv.org/pdf/2510.08222">Selection, Reflection and Self-Refinement: Revisit Reasoning Tasks via a Causal Lens</a>,
-              <em>International Conference on Learning Representations (<strong>ICLR</strong>)</em>, 2026.
-              <a href="https://github.com/dengyl20/SR2">[Code]</a>
-            </li>
-
-            <li style="margin: 5px;">
-              Yifan Shen*, Peiyuan Zhu*, Zijian Li, Shaoan Xie, Namrata Deka, Zongfang Liu, Zeyu Tang, <b>Guangyi Chen</b>, Kun Zhang,
-              <a href="https://arxiv.org/pdf/2502.02690">Controllable Video Generation with Provable Disentanglement</a>,
-              <em>International Conference on Learning Representations (<strong>ICLR</strong>)</em>, 2026.
-            </li>
-
-            <li style="margin: 5px;">
-              Gongxu Luo, Loka Li, <b>Guangyi Chen</b>, Haoyue Dai, Kun Zhang,
-              <a href="https://arxiv.org/abs/2509.25800">Characterization and Learning of Causal Graphs with Latent Confounders and Post-treatment Selection from Interventional Data</a>,
-              <em>International Conference on Learning Representations (<strong>ICLR</strong>)</em>, 2026.
-            </li>
-
-            <li style="margin: 5px;">
-              Loka Li*, Wong Yu Kang*, Minghao Fu, <b>Guangyi Chen</b>, Zhenhao Chen, Gongxu Luo, Yuewen Sun, Salman Khan, Peter Spirtes, Kun Zhang,
-              <a href="https://arxiv.org/pdf/2509.11362">PersonaX: Multimodal Datasets with LLM-Inferred Behavior Traits</a>,
-              <em>International Conference on Learning Representations (<strong>ICLR</strong>)</em>, 2026.
-            </li>
-
-            <li style="margin: 5px;">
-              Yunlong Deng*, <b>Guangyi Chen</b>*, Tianpei Gu, Lingjing Kong, Yan Li, Zeyu Tang, Kun Zhang,
-              <a href="https://arxiv.org/pdf/2510.10487">Towards Self-Refinement of Vision-Language Models with Triangular Consistency</a>,
-              <em>Thirty-ninth Conference on Neural Information Processing Systems (<strong>NeurIPS</strong>)</em>, 2025.
-              <a href="https://github.com/dengyl20/SRF-LLaVA-1.5">[Code]</a>
-            </li>
-
-            <li style="margin: 5px;">
-              <b>Guangyi Chen</b>*, Yunlong Deng*, Peiyuan Zhu*, Yan Li*, Yifan Shen, Zijian Li, Kun Zhang,
-              <a href="https://arxiv.org/abs/2510.14049">CausalVerse: Benchmarking Causal Representation Learning with Configurable High-Fidelity Simulations</a>,
-              <em>Thirty-ninth Conference on Neural Information Processing Systems (<strong>NeurIPS</strong>)</em>, 2025,
-              <strong style="color: #8c363e;">Spotlight</strong>.
-              <a href="https://causal-verse.github.io/">[Project Page]</a>
-              <a href="https://huggingface.co/CausalVerse">[Datasets]</a>
-              <a href="https://github.com/CausalVerse/CausalVerseBenchmark">[Code]</a>
-            </li>
-
-            <li style="margin: 5px;">
-              Zijian Li, Changze Zhou, Minghao Fu, Sanjay Manjunath, Fan Feng, <b>Guangyi Chen</b>, Yingyao Hu, Ruichu Cai, Kun Zhang,
-              <a href="https://openreview.net/pdf?id=0XCZWAo7wN">Online Time Series Forecasting with Theoretical Guarantees</a>,
-              <em>Thirty-ninth Conference on Neural Information Processing Systems (<strong>NeurIPS</strong>)</em>, 2025.
-            </li>
-
-            <li style="margin: 5px;">
-              Zijian Li*, Minghao Fu*, Junxian Huang, Yifan Shen, Ruichu Cai, Yuewen Sun, <b>Guangyi Chen</b>, Kun Zhang,
-              <a href="https://openreview.net/pdf?id=0J0y9vSCWf">Towards Identifiability of Hierarchical Temporal Causal Representation Learning</a>,
-              <em>Thirty-ninth Conference on Neural Information Processing Systems (<strong>NeurIPS</strong>)</em>, 2025.
-            </li>
-
-            <li style="margin: 5px;">
-              Jiayou Zhang, Yifan Shen, <b>Guangyi Chen</b>, Le Song, Eric P. Xing,
-              <a href="https://openreview.net/pdf?id=vJtnJfS2mQ">Dimensional Collapse in VQVAEs: Evidence and Remedies</a>,
-              <em>Thirty-ninth Conference on Neural Information Processing Systems (<strong>NeurIPS</strong>)</em>, 2025.
-            </li>
-
-            <li style="margin: 5px;">
-              Shaoan Xie*, Lingjing Kong*, Yujia Zheng, Zeyu Tang, Eric P. Xing, <b>Guangyi Chen</b>, Kun Zhang,
-              <a href="https://openreview.net/pdf?id=hUHRTaTfvZ">Learning Vision and Language Concepts for Controllable Image Generation</a>,
-              <em>International Conference on Machine Learning (<strong>ICML</strong>)</em>, 2025.
-            </li>
-
-            <li style="margin: 5px;">
-              Zeyu Tang*, Zhenhao Chen*, Xiangchen Song, Loka Li, Yunlong Deng, Yifan Shen, <b>Guangyi Chen</b>, Peter Spirtes, Kun Zhang,
-              <a href="https://openreview.net/pdf?id=p71VhJHAtq">Reflection-Window Decoding: Text Generation with Selective Refinement</a>,
-              <em>International Conference on Machine Learning (<strong>ICML</strong>)</em>, 2025.
-            </li>
-
-            <li style="margin: 5px;">
-              Ignavier Ng*, Yan Li*, Zijian Li, Yujia Zheng, <b>Guangyi Chen</b>, Kun Zhang,
-              <a href="https://openreview.net/pdf?id=BuN4FX0iBr">A General Representation-Based Approach to Multi-Source Domain Adaptation</a>,
-              <em>International Conference on Machine Learning (<strong>ICML</strong>)</em>, 2025.
-            </li>
-
-            <li style="margin: 5px;">
-              Shaoan Xie*, Lingjing Kong*, Yujia Zheng, Yu Yao, Zeyu Tang, Eric P. Xing, <b>Guangyi Chen</b>, Kun Zhang,
-              <a href="https://arxiv.org/abs/2507.22264">SmartCLIP: Modular Vision-Language Alignment with Identification Guarantees</a>,
-              <em>IEEE/CVF Conference on Computer Vision and Pattern Recognition (<strong>CVPR</strong>)</em>, 2025,
-              <strong style="color: #8c363e;">Highlight</strong>.
-            </li>
-
-            <li style="margin: 5px;">
-              Yuewen Sun*, Lingjing Kong*, <b>Guangyi Chen</b>, Loka Li, Gongxu Luo, Zijian Li, Yixuan Zhang, Yujia Zheng, Mengyue Yang, Petar Stojanov, Eran Segal, Eric P. Xing, Kun Zhang,
-              <a href="https://arxiv.org/pdf/2411.06518">Causal Representation Learning from Multimodal Biomedical Observations</a>,
-              <em>The Thirteenth International Conference on Learning Representations (<strong>ICLR</strong>)</em>, 2025.
-            </li>
-
-            <li style="margin: 5px;">
-              Zijian Li*, Yifan Shen*, Kaitao Zheng, Ruichu Cai, Xiangchen Song, Mingming Gong, <b>Guangyi Chen</b>, Kun Zhang,
-              <a href="https://arxiv.org/pdf/2405.15325">On the Identification of Temporal Causal Representation with Instantaneous Dependence</a>,
-              <em>The Thirteenth International Conference on Learning Representations (<strong>ICLR</strong>)</em>, 2025,
-              <strong style="color: #8c363e;">Oral</strong>.
-            </li>
-
-            <li style="margin: 5px;">
-              Zijian Li*, Shunxing Fan*, Yujia Zheng, Ignavier Ng, Shaoan Xie, <b>Guangyi Chen</b>, Xinshuai Dong, Ruichu Cai, Kun Zhang,
-              <a href="https://arxiv.org/abs/2503.00639">Synergy Between Sufficient Changes and Sparse Mixing Procedure for Disentangled Representation Learning</a>,
-              <em>The Thirteenth International Conference on Learning Representations (<strong>ICLR</strong>)</em>, 2025.
-            </li>
-
-            <li style="margin: 5px;">
-              Yuke Li*, Yujia Zheng*, <b>Guangyi Chen</b>, Kun Zhang, Heng Huang,
-              <a href="https://openreview.net/pdf?id=6Pz7afmsOp">Identification of Intermittent Temporal Latent Process</a>,
-              <em>The Thirteenth International Conference on Learning Representations (<strong>ICLR</strong>)</em>, 2025.
-            </li>
-
-            <li style="margin: 5px;">
-              Ruichu Cai, Zhifang Jiang, Kaitao Zheng, Zijian Li, Weilin Chen, Xuexin Chen, Yifan Shen, <b>Guangyi Chen</b>, Zhifeng Hao, Kun Zhang,
-              <a href="https://arxiv.org/abs/2405.16083">Learning Disentangled Representation for Multi-Modal Time-Series Sensing Signals</a>,
-              <em>Proceedings of the ACM Web Conference (<strong>WWW</strong>)</em>, 2025.
-            </li>
-
-            <li style="margin: 5px;">
-              Lingjing Kong*, <b>Guangyi Chen</b>*, Petar Stojanov, Haoxuan Li, Eric P. Xing, Kun Zhang,
-              <a href="https://arxiv.org/pdf/2501.09163">Towards Understanding Extrapolation: a Causal Lens</a>,
-              <em>Thirty-eighth Conference on Neural Information Processing Systems (<strong>NeurIPS</strong>)</em>, 2024.
-              <a href="https://github.com/Lingjing-Kong/extrapolation_experiments">[Code]</a>
-            </li>
-
-            <li style="margin: 5px;">
-              Lingjing Kong, <b>Guangyi Chen</b>, Biwei Huang, Eric P. Xing, Yuejie Chi, Kun Zhang,
-              <a href="https://arxiv.org/pdf/2406.00519">Learning Discrete Concepts in Latent Hierarchical Models</a>,
-              <em>Thirty-eighth Conference on Neural Information Processing Systems (<strong>NeurIPS</strong>)</em>, 2024.
-            </li>
-
-            <li style="margin: 5px;">
-              Xiangchen Song, Zijian Li, <b>Guangyi Chen</b>, Yujia Zheng, Yewen Fan, Xinshuai Dong, Kun Zhang,
-              <a href="https://arxiv.org/pdf/2409.03142">Causal Temporal Representation Learning with Nonstationary Sparse Transition</a>,
-              <em>Thirty-eighth Conference on Neural Information Processing Systems (<strong>NeurIPS</strong>)</em>, 2024.
-            </li>
-
-            <li style="margin: 5px;">
-              Loka Li*, Haoyue Dai*, Hanin Al Ghothani, Biwei Huang, Jiji Zhang, Shahar Harel, Isaac Bentwich, <b>Guangyi Chen</b>, Kun Zhang,
-              <a href="https://openreview.net/forum?id=pfvcsgFrJ6">On Causal Discovery in the Presence of Deterministic Relations</a>,
-              <em>Thirty-eighth Conference on Neural Information Processing Systems (<strong>NeurIPS</strong>)</em>, 2024.
-              <a href="https://github.com/lokali/DGES">[Code]</a>
-            </li>
-
-            <li style="margin: 5px;">
-              Hanqi Yan, Yanzheng Xiang, <b>Guangyi Chen</b>, Yifei Wang, Lin Gui, Yulan He,
-              <a href="https://arxiv.org/abs/2406.17969">Encourage or Inhibit Monosemanticity? Revisit Monosemanticity from a Feature Decorrelation Perspective</a>,
-              <em>The 2024 Conference on Empirical Methods in Natural Language Processing (<strong>EMNLP</strong>)</em>, 2024.
-              <a href="https://github.com/hanqi-qi/Revisit_monosemanticity">[Code]</a>
-            </li>
-
-            <li style="margin: 5px;">
-              Zuyan Liu, Benlin Liu, Jiahui Wang, Yuhao Dong, <b>Guangyi Chen</b>, Yongming Rao, Ranjay Krishna, Jiwen Lu,
-              <a href="https://arxiv.org/pdf/2407.18121">Efficient Inference of Vision Instruction-Following Models with Elastic Cache</a>,
-              <em>Proceedings of the European Conference on Computer Vision (<strong>ECCV</strong>)</em>, 2024.
-              <a href="https://github.com/liuzuyan/ElasticCache">[Code]</a>
-            </li>
-
-            <li style="margin: 5px;">
-              <b>Guangyi Chen</b>*, Yifan Shen*, Zhenhao Chen*, Xiangchen Song, Yuewen Sun, Weiran Yao, Xiao Liu, Kun Zhang,
-              <a href="https://arxiv.org/abs/2401.14535">CaRiNG: Learning Temporal Causal Representation under Non-Invertible Generation Process</a>,
-              <em>International Conference on Machine Learning (<strong>ICML</strong>)</em>, 2024.
-              <a href="https://github.com/sanshuiii/CaRiNG">[Code]</a>
-            </li>
-
-            <li style="margin: 5px;">
-              Yuke Li*, <b>Guangyi Chen</b>*, Ben Abramowitz, Stefano Anzellotti, Donglai Wei,
-              <a href="https://arxiv.org/abs/2402.12706">Learning Causal Domain-Invariant Temporal Dynamics for Few-Shot Action Recognition</a>,
-              <em>International Conference on Machine Learning (<strong>ICML</strong>)</em>, 2024.
-            </li>
-
-            <li style="margin: 5px;">
-              Shiyi Zhang*, Sule Bai*, <b>Guangyi Chen</b>, Lei Chen, Jiwen Lu, Junle Wang, Yansong Tang,
-              <a href="https://openaccess.thecvf.com/content/CVPR2024/papers/Zhang_Narrative_Action_Evaluation_with_Prompt-Guided_Multimodal_Interaction_CVPR_2024_paper.pdf">Narrative Action Evaluation with Prompt-Guided Multimodal Interaction</a>,
-              <em>IEEE/CVF Conference on Computer Vision and Pattern Recognition (<strong>CVPR</strong>)</em>, 2024.
-              <a href="https://github.com/shiyi-zh0408/NAE_CVPR2024">[Code]</a>
-            </li>
-
-
-            <li style="margin: 5px;">
-              <b>Guangyi Chen</b>*, Yuke Li*, Xiao Liu, Zijian Li, Eman Al Suradi, Donglai Wei, Kun Zhang,
-              <a href="https://openreview.net/pdf?id=Cu5wJa5LGO">LLCP: Learning Latent Causal Processes for Reasoning-based Video Question Answer</a>,
-              <em>The Twelfth International Conference on Learning Representations (<strong>ICLR</strong>)</em>, 2024.
-              <a href="https://github.com/CHENGY12/LLCP">[Code]</a>
-            </li>
-
-            <li style="margin: 5px;">
-              Songyao Jin, Feng Xie, <b>Guangyi Chen</b>, Biwei Huang, Zhengming Chen, Xinshuai Dong, Kun Zhang,
-              <a href="https://openreview.net/pdf?id=nHkMm0ywWm">Structural Estimation of Partially Observed Linear Non-Gaussian Acyclic Model: A Practical Approach with Identifiability</a>,
-              <em>The Twelfth International Conference on Learning Representations (<strong>ICLR</strong>)</em>, 2024.
-              <a href="https://openreview.net/attachment?id=nHkMm0ywWm&amp;name=supplementary_material">[Code]</a>
-            </li>
-
-            <li style="margin: 5px;">
-              Loka Li, Ignavier Ng, Gongxu Luo, Biwei Huang, <b>Guangyi Chen</b>, Tongliang Liu, Bin Gu, Kun Zhang,
-              <a href="https://openreview.net/pdf?id=m7tJxajC3G">Federated Causal Discovery from Heterogeneous Data</a>,
-              <em>The Twelfth International Conference on Learning Representations (<strong>ICLR</strong>)</em>, 2024.
-              <a href="https://github.com/lokali/FedCDH">[Code]</a>
-            </li>
-
-             <li style="margin: 5px;">
-              Tianjun Yao, Jiaqi Sun, Defu Cao, Kun Zhang, <b>Guangyi Chen</b>,
-              <a href="https://dl.acm.org/doi/pdf/10.1145/3589334.3645542">MuGSI: Distilling GNNs with Multi-Granularity Structural Information for Graph Classification</a>,
-              <em>Proceedings of the ACM Web Conference (<strong>WWW</strong>)</em>, 2024.
-            </li>
-
-            <li style="margin: 5px;">
-              Sheng Zhang, Muzammal Naseer, <b>Guangyi Chen</b>, Zhiqiang Shen, Salman Khan, Kun Zhang, Fahad Khan,
-              <a href="https://arxiv.org/pdf/2308.12960.pdf">Towards Realistic Zero-Shot Classification via Self Structural Semantic Alignment</a>,
-              <em>Thirty-Eighth AAAI Conference on Artificial Intelligence (<strong>AAAI</strong>)</em>, 2024,
-              <strong style="color: #8c363e;">Oral</strong>.
-              <a href="https://github.com/sheng-eatamath/S3A">[Code]</a>
-            </li>
-
-            <li style="margin: 5px;">
-              Zijian Li, Ruichu Cai, <b>Guangyi Chen</b>, Boyang Sun, Zhifeng Hao, Kun Zhang,
-              <a href="https://arxiv.org/pdf/2310.04723.pdf">Subspace Identification for Multi-Source Domain Adaptation</a>,
-              <em>Thirty-seventh Conference on Neural Information Processing Systems (<strong>NeurIPS</strong>)</em>, 2023,
-              <strong style="color: #8c363e;">Spotlight</strong>.
-              <a href="https://github.com/jozerozero/Subspace_Identification">[Code]</a>
-            </li>
-
-            <li style="margin: 5px;">
-              Xiangchen Song, Weiran Yao, Yewen Fan, Xinshuai Dong, <b>Guangyi Chen</b>, Juan Carlos Niebles, Eric P. Xing, Kun Zhang,
-              <a href="https://arxiv.org/pdf/2310.18615.pdf">Temporally Disentangled Representation Learning under Unknown Nonstationarity</a>,
-              <em>Thirty-seventh Conference on Neural Information Processing Systems (<strong>NeurIPS</strong>)</em>, 2023.
-            </li>
-
-            <li style="margin: 5px;">
-              Rongqing Li, Changsheng Li, Dongchun Ren, <b>Guangyi Chen</b>, Ye Yuan, Guoren Wang,
-              <a href="https://openreview.net/pdf?id=FOFJmR1oxt">BCDiff: Bidirectional Consistent Diffusion for Instantaneous Trajectory Prediction</a>,
-              <em>Thirty-seventh Conference on Neural Information Processing Systems (<strong>NeurIPS</strong>)</em>, 2023.
-            </li>
-
-            <li style="margin: 5px;">
-              <b>Guangyi Chen</b>*, Xiao Liu*, Guangrun Wang, Kun Zhang, Philip H.S. Torr, Xiao-Ping Zhang, Yansong Tang,
-              <a href="https://arxiv.org/pdf/2308.08414.pdf">Tem-adapter: Adapting Image-Text Pretraining for Video Question Answer</a>,
-              <em>IEEE International Conference on Computer Vision (<strong>ICCV</strong>)</em>, 2023.
-              <a href="https://github.com/XLiu443/Tem-adapter">[Code]</a>
-            </li>
-
-            <li style="margin: 5px;">
-              Jiaqi Sun, Lin Zhang, <b>Guangyi Chen</b>, Peng Xu, Kun Zhang, Yujiu Yang,
-              <a href="https://arxiv.org/abs/2305.06142">Feature Expansion for Graph Neural Networks</a>,
-              <em>International Conference on Machine Learning (<strong>ICML</strong>)</em>, 2023.
-              <a href="https://github.com/sajqavril/Feature-Extension-Graph-Neural-Networks">[Code]</a>
-            </li>
-
-            <li style="margin: 5px;">
-              <b>Guangyi Chen</b>*, Zhenhao Chen*, Shunxing Fan, Kun Zhang,
-              <a href="https://openaccess.thecvf.com/content/CVPR2023/papers/Chen_Unsupervised_Sampling_Promoting_for_Stochastic_Human_Trajectory_Prediction_CVPR_2023_paper.pdf">Unsupervised Sampling Promoting for Stochastic Human Trajectory Prediction</a>,
-              <em>IEEE/CVF Conference on Computer Vision and Pattern Recognition (<strong>CVPR</strong>)</em>, 2023.
-              <a href="https://github.com/viewsetting/Unsupervised_sampling_promoting">[Code]</a>
-            </li>
-
-            <li style="margin: 5px;">
-              Lingjing Kong*, Martin Q. Ma*, <b>Guangyi Chen</b>, Eric P. Xing, Yuejie Chi, Louis-Philippe Morency, Kun Zhang,
-              <a href="https://arxiv.org/abs/2306.04898">Understanding Masked Autoencoders via Hierarchical Latent Variable Models</a>,
-              <em>IEEE/CVF Conference on Computer Vision and Pattern Recognition (<strong>CVPR</strong>)</em>, 2023,
-              <strong style="color: #8c363e;">Highlight</strong>.
-            </li>
-
-
-            <li style="margin: 5px;">
-              Sheng Zhang, Salman Khan, Zhiqiang Shen, Muzammal Naseer, <b>Guangyi Chen</b>, Fahad Khan,
-              <a href="https://arxiv.org/pdf/2212.05590.pdf">PromptCAL: Contrastive Affinity Learning via Auxiliary Prompts for Generalized Novel Category Discovery</a>,
-              <em>IEEE/CVF Conference on Computer Vision and Pattern Recognition (<strong>CVPR</strong>)</em>, 2023.
-              <a href="https://github.com/sheng-eatamath/PromptCAL">[Code]</a>
-            </li>
-
-            <li style="margin: 5px;">
-              <b>Guangyi Chen</b>, Weiran Yao, Xiangchen Song, Xinyue Li, Yongming Rao, Kun Zhang,
-              <a href="https://arxiv.org/pdf/2210.01253.pdf">PLOT: Prompt Learning with Optimal Transport for Vision-Language Models</a>,
-              <em>The Eleventh International Conference on Learning Representations (<strong>ICLR</strong>)</em>, 2023,
-              <strong style="color: #8c363e;">Spotlight</strong>.
-              <a href="https://github.com/CHENGY12/PLOT/">[Code]</a>
-            </li>
-
-            <li style="margin: 5px;">
-              Junlong Li, <b>Guangyi Chen</b>, Yansong Tang, Jinan Bao, Kun Zhang, Jie Zhou, Jiwen Lu,
-              <a href="https://openreview.net/forum?id=RlPmWBiyp6w">GAIN: On the Generalization of Instructional Action Understanding</a>,
-              <em>The Eleventh International Conference on Learning Representations (<strong>ICLR</strong>)</em>, 2023.
-              <a href="https://drive.google.com/drive/folders/1FDPUFA9fRA-15oeOztYuOAqcWexFyk_T?usp=sharing">[Dataset]</a>
-              <a href="https://jun-long-li.github.io/GAIN/">[Project Page]</a>
-            </li>
-
-            <li style="margin: 5px;">
-              Qiaosong Chu, Shuyan Li, <b>Guangyi Chen</b>, Kai Li, Xiu Li,
-              <a href="https://arxiv.org/pdf/2301.04265.pdf">Adversarial Alignment for Source Free Object Detection</a>,
-              <em>Thirty-Seventh AAAI Conference on Artificial Intelligence (<strong>AAAI</strong>)</em>, 2023,
-              <strong style="color: #8c363e;">Oral</strong>.
-              <a href="https://github.com/ChuQiaosong/AASFOD">[Code]</a>
-            </li>
-
-            <li style="margin: 5px;">
-              Weiran Yao, <b>Guangyi Chen</b>, Kun Zhang,
-              <a href="https://arxiv.org/pdf/2210.13647.pdf">Temporally Disentangled Representation Learning</a>,
-              <em>Thirty-sixth Conference on Neural Information Processing Systems (<strong>NeurIPS</strong>)</em>, 2022.
-              <a href="https://www.catalyzex.com/paper/arxiv:2210.13647/code">[Code]</a>
-            </li>
-
-            <li style="margin: 5px;">
-              Lingjing Kong, Shaoan Xie, Weiran Yao, Yujia Zheng, <b>Guangyi Chen</b>, Petar Stojanov, Victor Akinwande, Kun Zhang,
-              <a href="https://proceedings.mlr.press/v162/kong22a/kong22a.pdf">Partial Disentanglement for Domain Adaptation</a>,
-              <em>International Conference on Machine Learning (<strong>ICML</strong>)</em>, 2022.
-              <a href="https://media.icml.cc/Conferences/ICML2022/supplementary/kong22a-supp.zip">[Code]</a>
-            </li>
-
-            <li style="margin: 5px;">
-              Tianpei Gu*, <b>Guangyi Chen</b>*, Junlong Li, Chunze Lin, Yongming Rao, Jie Zhou, Jiwen Lu,
-              <a href="https://arxiv.org/pdf/2203.13777.pdf">Stochastic Trajectory Prediction via Motion Indeterminacy Diffusion</a>,
-              <em>IEEE/CVF Conference on Computer Vision and Pattern Recognition (<strong>CVPR</strong>)</em>, 2022.
-              <a href="https://github.com/gutianpei/MID">[Code]</a>
-            </li>
-
-            <li style="margin: 5px;">
-              Yongming Rao, Wenliang Zhao, <b>Guangyi Chen</b>, Yansong Tang, Zheng Zhu, Guan Huang, Jie Zhou, Jiwen Lu,
-              <a href="https://arxiv.org/pdf/2112.01518.pdf">DenseCLIP: Language-Guided Dense Prediction with Context-Aware Prompting</a>,
-              <em>IEEE/CVF Conference on Computer Vision and Pattern Recognition (<strong>CVPR</strong>)</em>, 2022.
-              <a href="https://github.com/raoyongming/DenseCLIP">[Code]</a>
-            </li>
-
-            <li style="margin: 5px;">
-              Jinglin Xu*, Yongming Rao*, Xumin Yu, <b>Guangyi Chen</b>, Jie Zhou, Jiwen Lu,
-              <a href="https://openaccess.thecvf.com/content/CVPR2022/papers/Xu_FineDiving_A_Fine-Grained_Dataset_for_Procedure-Aware_Action_Quality_Assessment_CVPR_2022_paper.pdf">FineDiving: A Fine-grained Dataset for Procedure-aware Action Quality Assessment</a>,
-              <em>IEEE/CVF Conference on Computer Vision and Pattern Recognition (<strong>CVPR</strong>)</em>, 2022,
-              <strong style="color: #8c363e;">Oral</strong>.
-              <a href="https://github.com/xujinglin/FineDiving">[Code]</a>
-              <a href="https://sites.google.com/view/finediving">[Project]</a>
-            </li>
-
-            <li style="margin: 5px;">
-              Jinglin Xu*, <b>Guangyi Chen</b>*, Jiwen Lu, Jie Zhou,
-              <a href="https://ieeexplore.ieee.org/document/9758637/">Unintentional Action Localization via Counterfactual Examples</a>,
-              <em>IEEE Transactions on Image Processing (<strong>TIP</strong>)</em>, 2022.
-            </li>
-
-            <li style="margin: 5px;">
-              Jinglin Xu*, <b>Guangyi Chen</b>*, Nuoxing Zhou, Wei-Shi Zheng, Jiwen Lu,
-              <a href="https://ieeexplore.ieee.org/document/9751384/">Probabilistic Temporal Modeling for Unintentional Action Localization</a>,
-              <em>IEEE Transactions on Image Processing (<strong>TIP</strong>)</em>, 2022.
-            </li>
-
-            <li style="margin: 5px;">
-              <b>Guangyi Chen</b>, Junlong Li, Jiwen Lu, Jie Zhou,
-              <a href="https://arxiv.org/pdf/2107.14202.pdf">Human Trajectory Prediction via Counterfactual Analysis</a>,
-              <em>IEEE International Conference on Computer Vision (<strong>ICCV</strong>)</em>, 2021.
-              <a href="https://github.com/CHENGY12/CausalHTP">[Code]</a>
-            </li>
-
-            <li style="margin: 5px;">
-              <b>Guangyi Chen</b>, Junlong Li, Nuoxing Zhou, Liangliang Ren, Jiwen Lu,
-              <a href="https://arxiv.org/pdf/2107.14204.pdf">Personalized Trajectory Prediction via Distribution Discrimination</a>,
-              <em>IEEE International Conference on Computer Vision (<strong>ICCV</strong>)</em>, 2021.
-              <a href="https://github.com/CHENGY12/DisDis">[Code]</a>
-            </li>
-
-            <li style="margin: 5px;">
-              Yongming Rao*, <b>Guangyi Chen</b>*, Jiwen Lu, Jie Zhou,
-              <a href="https://arxiv.org/abs/2108.08728">Counterfactual Attention Learning for Fine-Grained Visual Categorization and Re-identification</a>,
-              <em>IEEE International Conference on Computer Vision (<strong>ICCV</strong>)</em>, 2021.
-              <a href="https://github.com/raoyongming/CAL">[Code]</a>
-            </li>
-
-            <li style="margin: 5px;">
-              <b>Guangyi Chen</b>, Tianpei Gu, Jiwen Lu, Jin-An Bao, Jie Zhou,
-              <a href="https://arxiv.org/abs/2108.05340">Person Re-identification via Attention Pyramid</a>,
-              <em>IEEE Transactions on Image Processing (<strong>TIP</strong>)</em>, 2021.
-              <a href="https://github.com/CHENGY12/APNet">[Code]</a>
-            </li>
-
-            <li style="margin: 5px;">
-              <b>Guangyi Chen</b>*, Yongming Rao*, Jiwen Lu, Jie Zhou,
-              <a href="https://www.ecva.net/papers/eccv_2020/papers_ECCV/papers/123530647.pdf">Temporal Coherence or Temporal Motion: Which is More Critical for Video-based Person Re-identification?</a>,
-              <em>Proceedings of the European Conference on Computer Vision (<strong>ECCV</strong>)</em>, 2020.
-            </li>
-
-            <li style="margin: 5px;">
-              <b>Guangyi Chen</b>, Yuhao Lu, Jiwen Lu, Jie Zhou,
-              <a href="https://www.ecva.net/papers/eccv_2020/papers_ECCV/papers/123530630.pdf">Deep Credible Metric Learning for Unsupervised Domain Adaptation Person Re-identification</a>,
-              <em>Proceedings of the European Conference on Computer Vision (<strong>ECCV</strong>)</em>, 2020.
-            </li>
-
-            <li style="margin: 5px;">
-              <b>Guangyi Chen</b>, Jiwen Lu, Ming Yang, Jie Zhou,
-              <a href="https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9099320">Learning Recurrent 3D Attention for Video-Based Person Re-identification</a>,
-              <em>IEEE Transactions on Image Processing (<strong>TIP</strong>)</em>, 2020.
-            </li>
-
-            <li style="margin: 5px;">
-              <b>Guangyi Chen</b>, Tianren Zhang, Jiwen Lu, Jie Zhou,
-              <a href="https://openaccess.thecvf.com/content_ICCV_2019/papers/Chen_Deep_Meta_Metric_Learning_ICCV_2019_paper.pdf">Deep Meta Metric Learning</a>,
-              <em>IEEE International Conference on Computer Vision (<strong>ICCV</strong>)</em>, 2019.
-              <a href="https://github.com/CHENGY12/DMML">[Code]</a>
-            </li>
-
-            <li style="margin: 5px;">
-              <b>Guangyi Chen</b>, Chunze Lin, Liangliang Ren, Jiwen Lu, Jie Zhou,
-              <a href="https://openaccess.thecvf.com/content_ICCV_2019/papers/Chen_Self-Critical_Attention_Learning_for_Person_Re-Identification_ICCV_2019_paper.pdf">Self-Critical Attention Learning for Person Re-Identification</a>,
-              <em>IEEE International Conference on Computer Vision (<strong>ICCV</strong>)</em>, 2019.
-            </li>
-
-            <li style="margin: 5px;">
-              <b>Guangyi Chen</b>, Jiwen Lu, Ming Yang, Jie Zhou,
-              <a href="https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=8675957">Spatial-Temporal Attention-aware Learning for Video-based Person Re-identification</a>,
-              <em>IEEE Transactions on Image Processing (<strong>TIP</strong>)</em>, 2019.
-            </li>
-          </ul>
-        </div>
-      </div>
-
-      <script>
-        const toggleBtn = document.getElementById("toggle-publications-btn");
-        const selectiveList = document.getElementById("selective-publications");
-        const fullList = document.getElementById("full-publications");
-
-        let showingFullList = false;
-
-        toggleBtn.addEventListener("click", function () {
-          showingFullList = !showingFullList;
-
-          if (showingFullList) {
-            selectiveList.style.display = "none";
-            fullList.style.display = "block";
-            toggleBtn.textContent = "Show Selective Papers";
-          } else {
-            selectiveList.style.display = "block";
-            fullList.style.display = "none";
-            toggleBtn.textContent = "Show Full List";
-          }
-        });
-      </script>
-    </div>
-  </div>
-</section>
-        
-        <section class="section awards" data-section="section4">
-            <div class="container">
-                <div class="section-heading">
-                    <h2>Honors and Awards</h2>
-                    <div class="line-dec"></div>
-                </div>
-                <div class="left">
-                        <p>
-                            <li style="margin: 5px;"> IEEE BigData Rising Star, 2026</li>
-                            <li style="margin: 5px;"> World’s Top 2% Scientists, Stanford–Elsevier, 2025 and 2026</li>
-                            <li style="margin: 5px;"> Jiang Zhen Scholarship, Tsinghua University, 2020</li>
-                            <li style="margin: 5px;"> 2nd place in Semi-Supervised Recognition Challenge at FGVC7, CVPR, 2020</li>
-                            <!-- <li style="margin: 5px;"> Samsung Scholarship, 2019</li> -->
-                            <!-- <li style="margin: 5px;"> Academic Excellence Scholarship, Tsinghua University, 2015</li> -->
-                            <!-- <li style="margin: 5px;"> Academic Excellence Scholarship, Tsinghua University, 2015</li> -->
-                            <!-- <li style="margin: 5px;"> Tsinghua Scholarship, Tsinghua University, 2014</li> -->
-                            <li style="margin: 5px;"> National Encouragement Scholarship, Ministry of Education of P.R. China, 2013 and 2014</li>
-                            <!-- <li style="margin: 5px;"> National Encouragement Scholarship, Ministry of Education of P.R. China, 2013</li> -->
-                        </p>
-                    </div>
-            </div>
-        </section>
-        <section class="section teaching" data-section="section5">
-            <div class="container">
-                <div class="section-heading">
-                    <h2>Teaching</h2>
-                    <div class="line-dec"></div>
-                </div>
-                <div class="news">
-                    <p>
-                        <li style="margin: 5px;">
-                            <b>TA</b> Analog Electronic Technology Foundation, Tsinghua University, 2018.
-                        </li>
-                        <li style="margin: 5px;">
-                            <b>TA</b> Analog Electronic Technology Foundation, Tsinghua University, 2019.
-                        </li>
-                        <li style="margin: 5px;">
-                            <b>TA</b> Numerical Analysis and Algorithm, Tsinghua University, 2019.
-                        </li>
-                        <li style="margin: 5px;">
-                            <b>TA</b> Probabilistic and Statistical Inference (ML703), MBZUAI，2021, Fall.
-                        </li>
-                        <li style="margin: 5px;">
-                            <b>TA</b> Probabilistic and Statistical Inference (ML703), MBZUAI，2022, (Spring, Fall).
-                        </li>
-                        <li style="margin: 5px;">
-                            <b>TA</b> Advanced Probabilistic and Statistical Inference (ML803), MBZUAI，2023, (Spring, Fall).
-                        </li>
-                        <li style="margin: 5px;">
-                            <b>TA</b> Advanced Probabilistic and Statistical Inference (ML803), MBZUAI，2024, Spring.
-                        </li>
-                    </p>
-                </div>
-            </div>
-        </section>
-        <!--         <section class="section services" data-section="section5">
-            <div class="container">
-                <div class="section-services">
-                    <h2>Services</h2>
-                    <div class="line-dec"></div>
-                </div>
-                <div class="news">
-                    <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
-                        <tbody>
-                            <tr>
-                                <td style="padding:20px;width:100%;vertical-align:middle">
-                                    <heading>Competition Awards</heading>
-                                    <p>
-                                        <li style="margin: 5px;"> 2nd place in Semi-Supervised Recognition Challenge at FGVC7 (CVPR 2020)</li>
-                                    </p>
-                                </td>
-                            </tr>
-                        </tbody>
-                    </table>
-                    <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
-                        <tbody>
-                            <tr>
-                                <td style="padding:20px;width:100%;vertical-align:middle">
-                                    <heading>Academic Services</heading>
-                                    <p>
-                                        <li style="margin: 5px;">
-                                            <b>Co-organizer:</b> for the ICME 2019 workshop: The Third Workshop on Human Identification in Multimedia (HIM'19) <a href="http://ivg.au.tsinghua.edu.cn/him19/"> [website]</a>
-                                        </li>
-                                        <li style="margin: 5px;">
-                                            <b>Conference Reviewer / Program Committee Member:</b> CVPR, ICCV, ICML, NeurIPS, ICLR and so on.
-                                        </li>
-                                        <li style="margin: 5px;">
-                                            <b>Journal Reviewer:</b> TIP, TMM, TCSVT and so on.
-                                        </li>
-                                    </p>
-                                </td>
-                            </tr>
-                        </tbody>
-                    </table>
-                </div>
-            </div>
-        </section> -->
-        <section class="section services" data-section="section6">
-            <div class="container">
-                <div class="section-heading">
-                    <h2>Academic Services</h2>
-                    <div class="line-dec"></div>
-                    <!-- <h3>Competitions</h3>
-                    <div class="left">
-                        <p>
-                            <li style="margin: 5px;"> 2nd place in Semi-Supervised Recognition Challenge at FGVC7 (CVPR 2020)</li>
-                        </p>
-                    </div>
-                    <h3>Academic Services</h3> -->
-                    <div class="left">
-                        <p>
-                            <li style="margin: 5px;">
-                                <b>Publicity Chair:</b> for CLeaR 2023.
-                            </li>
-                            <li style="margin: 5px;">
-                                <b>Area Chair:</b> for ICLR 2026, ICML 2026.
-                            </li>
-                            <!-- <li style="margin: 5px;">
-                                <b>Co-organizer:</b> The Third Workshop on Human Identification in Multimedia (HIM'19) at ICME<a href="http://ivg.au.tsinghua.edu.cn/him19/"> [website]</a>
-                                The Workshop on Causal Representation Learning at NeurIPS<a href="https://crl-community.github.io/neurips24.html"> [website]</a>
-                                The Workshop on Causal Representation Learning at ICDM<a href="https://crl-community.github.io/icdm24.html"> [website]</a>
-                            </li> -->
-                            <li style="margin: 5px;">
-                                <b>Co-organizer:</b>
-                                <ul style="list-style-type: none; padding-left: 25px;">
-                                    <li style="margin: 4px;">
-                                        <b>The Tutorial on Structured Representation Learning for LLMs</b> at AAAI 2026 – <a href="https://srl4llm.github.io/">[Website]</a>
-                                    </li>
-                                    <li style="margin: 4px;">
-                                        <b>The Workshop on Causal Representation Learning</b> at NeurIPS 2024 – <a href="https://crl-community.github.io/neurips24.html">[Website]</a>
-                                    </li>
-                                    <li style="margin: 4px;">
-                                        <b>The Workshop on Causal Representation Learning</b> at ICDM 2024 – <a href="https://crl-community.github.io/icdm24.html">[Website]</a>
-                                    </li>
-                                    <li style="margin: 4px;">
-                                        <b>The Third Workshop on Human Identification in Multimedia </b> at ICME 2019 – <a href="http://ivg.au.tsinghua.edu.cn/him19/">[Website]</a>
-                                    </li>             
-                                </ul>
-                            </li>
-                            <li style="margin: 5px;">
-                                <b>Conference Reviewer / Program Committee Member:</b> CVPR, ICCV, ECCV, NeurIPS, ICML, ICLR, AAAI, and so on.
-                            </li>
-                            <li style="margin: 5px;">
-                                <b>Journal Reviewer:</b> TPAMI, TIP, IJCV, TNNLS, TMM, TCSVT, and so on.
-                            </li>
-                        </p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <div class="clustrmaps-align">
-            <div id="clustrmaps-widget" style="width: 15%; margin-top: 25px; display: inline-block; text-align: center;">
-                <script type="text/javascript" id="clustrmaps" src="//cdn.clustrmaps.com/map_v2.js?cl=ffffff&w=a&t=tt&d=c1Aa0NlYq_4nd3vAMMpqm5eYGS2vsxlD2WtE0xHe9RI&co=565656&cmo=8d363f&cmn=3a76cc"></script>
-            </div>
-        </div>
-
-    </div>
-
-
-
-    <!-- Scripts -->
-    <!-- Bootstrap core JavaScript -->
-    <script src="vendor/jquery/jquery.min.js"></script>
-    <script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-    <script src="assets/js/isotope.min.js"></script>
-    <script src="assets/js/owl-carousel.js"></script>
-    <script src="assets/js/lightbox.js"></script>
-    <script src="assets/js/custom.js"></script>
-    <script>
-    //according to loftblog tut
-    $(".main-menu li:first").addClass("active");
-
-    var showSection = function showSection(section, isAnimate) {
-        var direction = section.replace(/#/, ""),
-            reqSection = $(".section").filter(
-                '[data-section="' + direction + '"]'
-            ),
-            reqSectionPos = reqSection.offset().top - 0;
-
-        if (isAnimate) {
-            $("body, html").animate({
-                    scrollTop: reqSectionPos
-                },
-                800
-            );
-        } else {
-            $("body, html").scrollTop(reqSectionPos);
-        }
-    };
-
-    var checkSection = function checkSection() {
-        $(".section").each(function() {
-            var $this = $(this),
-                topEdge = $this.offset().top - 80,
-                bottomEdge = topEdge + $this.height(),
-                wScroll = $(window).scrollTop();
-            if (topEdge < wScroll && bottomEdge > wScroll) {
-                var currentId = $this.data("section"),
-                    reqLink = $("a").filter("[href*=\\#" + currentId + "]");
-                reqLink
-                    .closest("li")
-                    .addClass("active")
-                    .siblings()
-                    .removeClass("active");
-            }
-        });
-    };
-
-    $(".main-menu").on("click", "a", function(e) {
-        e.preventDefault();
-        showSection($(this).attr("href"), true);
-    });
-
-    $(window).scroll(function() {
-        checkSection();
-    });
-    </script>
+</main>
+
+<script src="data.js"></script>
+<script src="kit.js"></script>
+<script src="sketches.js"></script>
+<script src="strip.js"></script>
+<script src="pen3d.js"></script>
+<script src="world.js"></script>
+<script src="app.js"></script>
+<script src="home.js"></script>
+<script src="news.js"></script>
+<script src="cups.js"></script>
+<script src="run.js"></script>
+<script src="agent.js"></script>
+<script src="scene.js"></script>
+<script src="research.js"></script>
+<script src="papers.js"></script>
+<script src="coast.js"></script>
+<script src="globe.js"></script>
 </body>
-
 </html>
