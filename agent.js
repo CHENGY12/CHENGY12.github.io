@@ -36,7 +36,7 @@
   window.Agent = class {
     constructor(box) {
       this.box = box; this.u = calm.matches ? 37.9999 : 0; this.play = false; this.over = null;
-      box.innerHTML = `<p class="spell">${bi('One real run: <span class="whole">fixing a bug in Django</span>', '一次真实运行：<span class="whole">修复 Django 的一个 bug</span>')}</p><div class="run"><canvas></canvas><div class="trace" role="slider" tabindex="0" data-keys aria-label="Step of the run" aria-valuemin="1" aria-valuemax="${N}"></div><p class="acts"><button type="button" class="more"></button><span></span></p><div class="hand"></div></div>`;
+      box.innerHTML = `<p class="spell">${bi('One real run of NCE: editing context while fixing a Django bug', 'NCE 的一次真实运行：<span class="whole">边修 Django 的 bug，边编辑上下文</span>')}</p><div class="run"><canvas></canvas><div class="trace" role="slider" tabindex="0" data-keys aria-label="Step of the run" aria-valuemin="1" aria-valuemax="${N}"></div><p class="acts"><button type="button" class="more"></button><span></span></p><div class="hand"></div></div>`;
       this.cv = $('canvas', box); this.tr = $('.trace', box); this.hand = $('.hand', box); this.btn = $('button', box); this.say = $('.acts span', box); this.loop = new Loop(box, dt => this.step(dt));
       const from = e => { const r = this.tr.getBoundingClientRect(); this.stop(); this.go(floor(clamp((e.clientX - r.left - this.P) / (r.width - 2 * this.P)) * (N - .001)) + .9999); };
       this.tr.addEventListener('pointerdown', e => { if (e.button) return; this.tr.setPointerCapture(e.pointerId); this.held = true; from(e); }); this.tr.addEventListener('pointermove', e => { if (this.held) from(e); }); for (const k of ['pointerup', 'pointercancel']) this.tr.addEventListener(k, () => this.held = false);

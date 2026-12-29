@@ -105,11 +105,11 @@
   <article class="topic">
     <div class="words"><div>
       <h2><span class="en">Causal representation learning</span><span class="zh">因果表征学习</span></h2>
-      <p><span class="en">Video, images, text and time series are like shadows of a simpler causal process. This direction asks when the variables of that process can be identified from data, and builds methods and benchmarks that recover them.</span><span class="zh">视频、图像、文本和时间序列，就像更简单的因果过程投下的影子。我们探究观测背后的隐变量在什么条件下可以从数据中辨识出来，并提出恢复它们的方法。</span></p>
-    </div></div>
-    <div class="example">
+      <p><span class="en">Video, images, text and time series are like shadows of a simpler causal process. We ask when the latent variables behind observations can be identified from data, and propose methods that recover them.</span><span class="zh">视频、图像、文本和时间序列，就像更简单的因果过程投下的影子。我们探究观测背后的隐变量在什么条件下可以从数据中辨识出来，并提出恢复它们的方法。</span></p>
       <div class="cite"><h3><a href="https://arxiv.org/abs/2401.14535">CaRiNG: Learning Temporal Causal Representation under Non-Invertible Generation Process</a></h3> <small>ICML 2024, <a href="https://github.com/sanshuiii/CaRiNG"><span class="en">code</span><span class="zh">代码</span></a></small> <button type="button" class="more" aria-expanded="false" aria-controls="more-crl"><span class="en">More papers</span><span class="zh">更多论文</span></button></div>
       <div class="fold" id="more-crl"><div><ul data-papers="CausalVerse|On the Identification of Temporal Causal Representation with Instantaneous|Temporally Disentangled Representation Learning"></ul></div></div>
+    </div></div>
+    <div class="example">
       <figure id="cups"></figure>
     </div>
   </article>
@@ -117,41 +117,23 @@
   <article class="topic">
     <div class="words"><div>
       <h2><span class="en">LLM agents</span><span class="zh">LLM agent</span></h2>
-      <p><span class="en">Language models now work through long tasks on their own. This direction studies what such agents need inside: a memory they can manage, reasoning that corrects itself, a model of the world they act in, and more. The aim is agents whose inner state people can read, check and steer, making them transparent, safe and controllable.</span><span class="zh">大语言模型正在成为能独立完成长任务的 agent。我们研究它们内部需要什么：能自己管理的记忆、能自我修正的推理、对所处环境的认识等等。目标是让人能读懂、检查并引导 agent 的内部状态，做到透明、安全、可控。</span></p>
-    </div></div>
-    <div class="example">
+      <p><span class="en">Language models now work through long tasks on their own. We study what such agents need inside: a memory they can manage, reasoning that corrects itself, a model of the world they act in, and more. The aim is agents whose inner state people can read, check and steer, making them transparent, safe and controllable.</span><span class="zh">大语言模型正在成为能独立完成长任务的 agent。我们研究它们内部需要什么：能自己管理的记忆、能自我修正的推理、对所处环境的认识等等。目标是让人能读懂、检查并引导 agent 的内部状态，做到透明、安全、可控。</span></p>
       <div class="cite"><h3><a href="https://arxiv.org/abs/2610.25550">Editing as Language: Teaching LLM Agents a Grammar for Native Context Editing</a></h3> <small>arXiv 2026, <a href="https://dengyl20.github.io/native-context-editing/"><span class="en">project page</span><span class="zh">项目主页</span></a></small> <button type="button" class="more" aria-expanded="false" aria-controls="more-agents"><span class="en">More papers</span><span class="zh">更多论文</span></button></div>
       <div class="fold" id="more-agents"><div><ul data-papers="Deployment-Memory|Selection, Reflection|From Reasoning Traces|Learning Task-Sufficient World Models"></ul></div></div>
+    </div></div>
+    <div class="example">
       <figure id="agent"></figure>
-    </div>
-    <div class="recipe">
-      <h3><span class="en">How Editing as Language puts memory into the model</span><span class="zh">Editing as Language 怎样把记忆能力放进模型</span></h3>
-      <div>
-        <svg class="pen" viewBox="0 0 330 140" aria-hidden="true"><rect class="p" x="1" y="2" width="328" height="136" rx="13"/><rect class="p" x="12" y="13" width="27.8" height="31" rx="5"/><rect class="p" x="46.8" y="13" width="27.8" height="31" rx="5"/><rect class="p" x="81.6" y="13" width="27.8" height="31" rx="5"/><rect class="p" x="116.3" y="13" width="27.8" height="31" rx="5"/><rect class="p" x="151.1" y="13" width="27.8" height="31" rx="5"/><rect class="p" x="185.9" y="13" width="27.8" height="31" rx="5"/><rect class="p" x="220.7" y="13" width="27.8" height="31" rx="5"/><rect class="p" x="255.4" y="13" width="27.8" height="31" rx="5"/><rect class="p" x="290.2" y="13" width="27.8" height="31" rx="5"/><rect class="pale" x="12" y="51" width="62" height="31" rx="5"/><text x="43" y="71.5" text-anchor="middle">drop</text><rect class="pale" x="81" y="51" width="84" height="31" rx="5"/><text x="123" y="71.5" text-anchor="middle">rewrite</text><rect class="pale" x="172" y="51" width="84" height="31" rx="5"/><text x="214" y="71.5" text-anchor="middle">append</text><rect class="pale" x="263" y="51" width="55" height="31" rx="5"/><text x="290.5" y="71.5" text-anchor="middle">lock</text><rect class="pale" x="12" y="89" width="32.1" height="31" rx="5"/><text x="28.1" y="109.5" text-anchor="middle">00</text><rect class="pale" x="51.1" y="89" width="32.1" height="31" rx="5"/><text x="67.2" y="109.5" text-anchor="middle">01</text><rect class="pale" x="90.2" y="89" width="32.1" height="31" rx="5"/><text x="106.3" y="109.5" text-anchor="middle">02</text><rect class="pale" x="129.4" y="89" width="32.1" height="31" rx="5"/><text x="145.4" y="109.5" text-anchor="middle">03</text><rect class="pale" x="168.5" y="89" width="32.1" height="31" rx="5"/><text x="184.6" y="109.5" text-anchor="middle">04</text><rect class="pale" x="207.6" y="89" width="32.1" height="31" rx="5"/><text x="223.7" y="109.5" text-anchor="middle">05</text><rect class="pale" x="246.8" y="89" width="32.1" height="31" rx="5"/><text x="262.8" y="109.5" text-anchor="middle">06</text><rect class="pale" x="285.9" y="89" width="32.1" height="31" rx="5"/><text x="301.9" y="109.5" text-anchor="middle">07</text></svg>
-        <h4><span class="en">70 new tokens</span><span class="zh">70 个新 token</span></h4>
-        <p><span class="en">Six for editing, and 64 that name the blocks of its context. The model reads and writes them like any other word.</span><span class="zh">6 个用来编辑，64 个用来给上下文的每一块编号。模型像读写普通文字一样读写它们。</span></p>
-      </div>
-      <div>
-        <svg class="pen" viewBox="0 0 330 140" aria-hidden="true"><rect class="p" x="6" y="30" width="21" height="25" rx="2"/><rect class="p" x="37" y="30" width="21" height="25" rx="2"/><rect class="pale" x="68" y="30" width="21" height="25" rx="2"/><rect class="p" x="99" y="30" width="21" height="25" rx="2"/><rect class="p" x="130" y="30" width="21" height="25" rx="2"/><rect class="p" x="161" y="30" width="21" height="25" rx="2"/><rect class="p" x="192" y="30" width="21" height="25" rx="2"/><rect class="p" x="223" y="30" width="21" height="25" rx="2"/><path class="red" d="M63 47L94 38"/><path d="M271 38C236 2 128 -10 82 20M91 11L81 21L95 23"/><path class="p" d="M272 43Q296 21 320 43Q296 65 272 43Z"/><circle class="f" cx="293" cy="43" r="5.5"/><rect class="p" x="6" y="104" width="21" height="25" rx="2"/><rect class="p" x="37" y="104" width="21" height="25" rx="2"/><rect class="pale" x="68" y="104" width="21" height="25" rx="2"/><rect class="p" x="99" y="104" width="21" height="25" rx="2"/><rect class="p" x="130" y="104" width="21" height="25" rx="2"/><rect class="gone" x="161" y="104" width="21" height="25" rx="2"/><rect class="gone" x="192" y="104" width="21" height="25" rx="2"/><rect class="gone" x="223" y="104" width="21" height="25" rx="2"/><path class="red" d="M63 121L94 112"/><g transform="translate(97 106) rotate(-52)"><path class="p" d="M0 0L11 -5.5H50V5.5H11Z"/><path d="M11 -5.5V5.5M43 -5.5V5.5"/><path class="f" d="M0 0L4.6 -2.3V2.3Z"/></g></svg>
-        <h4><span class="en">Two teachers</span><span class="zh">两位老师</span></h4>
-        <p><span class="en">Two teachers mark up nearly 180,000 recorded runs. One reads each run to the end and finds when a block is no longer needed. The other sees only the present, and writes the edits.</span><span class="zh">两位老师标注了近 18 万条真实运行记录。一个读完全程，找出每一块从哪一步起不再需要；另一个只看到当下，写出该做的编辑。</span></p>
-      </div>
-      <div>
-        <svg class="pen" viewBox="0 0 330 140" aria-hidden="true"><text x="0" y="12"><tspan class="en">Tasks solved</tspan><tspan class="zh">完成的任务</tspan></text><rect class="p" x="1" y="20" width="234.8" height="13"/><text x="243.8" y="32">48.3%</text><rect class="y" x="1" y="39" width="262.0" height="13"/><text x="271.0" y="51">53.9%</text><text x="0" y="94"><tspan class="en">Tokens per task</tspan><tspan class="zh">每个任务用的 token</tspan></text><rect class="p" x="1" y="102" width="262.0" height="13"/><text x="271.0" y="114">7.76M</text><rect class="y" x="1" y="121" width="167.5" height="13"/><text x="176.5" y="133">4.96M</text></svg>
-        <h4><span class="en">More solved with less</span><span class="zh">用得更少，做成更多</span></h4>
-        <p><span class="en">The same model, averaged over four agent benchmarks. In white, the software around it sums up a full context. In red, it edits its own.</span><span class="zh">同一个模型在四个 agent 基准上的平均结果。白色是上下文写满后由外部程序压缩成摘要，红色是模型自己编辑。</span></p>
-      </div>
     </div>
   </article>
 
   <article class="topic">
     <div class="words"><div>
       <h2><span class="en">Controllable generative AI</span><span class="zh">可控生成式 AI</span></h2>
-      <p><span class="en">Although generative models now produce images and videos of remarkable quality, fine-grained control over the generated content remains fragile. This direction learns the concepts behind that content and how they depend on one another, and asks when each of them can be controlled on its own.</span><span class="zh">尽管图像和视频的生成质量非常高，对生成内容的精细控制仍然脆弱。我们学习内容背后的概念以及它们之间的依赖关系，并研究每个概念在什么条件下可以单独控制。</span></p>
-    </div></div>
-    <div class="example">
+      <p><span class="en">Although generative models now produce images and videos of remarkable quality, fine-grained control over the generated content remains fragile. We learn the concepts behind that content and how they depend on one another, and ask when each of them can be controlled on its own.</span><span class="zh">尽管图像和视频的生成质量非常高，对生成内容的精细控制仍然脆弱。我们学习内容背后的概念以及它们之间的依赖关系，并研究每个概念在什么条件下可以单独控制。</span></p>
       <div class="cite"><h3><a href="https://arxiv.org/abs/2611.28098">Causal Dioramas: Controllable Video Generation, Revision and Editing via Intervention</a></h3> <small>arXiv 2026, <a href="https://sanshuiii.github.io/CausalDiorama/"><span class="en">project page</span><span class="zh">项目主页</span></a></small> <button type="button" class="more" aria-expanded="false" aria-controls="more-gen"><span class="en">More papers</span><span class="zh">更多论文</span></button></div>
       <div class="fold" id="more-gen"><div><ul data-papers="Controllable Video Generation with Provable|MEV|Learning Vision and Language Concepts"></ul></div></div>
+    </div></div>
+    <div class="example">
       <figure id="scene"></figure>
     </div>
   </article>

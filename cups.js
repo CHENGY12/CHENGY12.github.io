@@ -113,8 +113,8 @@
     drop() { const w = this.way; if (!w) return; const q = w.q, to = round(q); this.act(.08 + .4 * abs(to - q), u => this.pass(mix(q, to, u)), () => this.settle()); }
 
     /* ---- the camera, closer and lower while the scroll is shut ---- */
-    size() { const w = this.w = this.table.clientWidth, k = this.k = min(w / 6.25, 92); this.h = round(k * 6.05); this.table.style.height = this.h + 'px'; const d = this.d = min(3, max(1, devicePixelRatio || 1)); this.cv.width = round(w * d); this.cv.height = round(this.h * d); const g = getComputedStyle(this.box), v = n => g.getPropertyValue(n).trim(); [this.ink, this.mark, this.tint, this.hair, this.paper] = ['--ink', '--mark', '--tint', '--hair', '--paper'].map(v); this.font = g.fontFamily; this.f = w < 460 ? .9 : 1; this.look(this.open); }
-    look(o) { const e = mix(.6, .96, o); this.eye = { k: this.k * mix(min(1.44, this.w / this.k / 5.72), 1, o), s: sin(e), c: cos(e), y: this.k * mix(3.3, 1.7, o) }; }
+    size() { const w = this.w = this.table.clientWidth, k = this.k = min(w / 6.25, w < 460 ? 92 : 47); this.h = round(k * 6.05); this.table.style.height = this.h + 'px'; const d = this.d = min(3, max(1, devicePixelRatio || 1)); this.cv.width = round(w * d); this.cv.height = round(this.h * d); const g = getComputedStyle(this.box), v = n => g.getPropertyValue(n).trim(); [this.ink, this.mark, this.tint, this.hair, this.paper] = ['--ink', '--mark', '--tint', '--hair', '--paper'].map(v); this.font = g.fontFamily; this.f = w < 460 ? .9 : 1; this.look(this.open); }
+    look(o) { const e = mix(.6, .96, o); this.eye = { k: this.k * mix(min(1.95, this.w / this.k / 5.72), 1, o), s: sin(e), c: cos(e), y: this.k * mix(3.3, 1.7, o) }; }
     see(x, y, z) { const e = this.eye, f = e.k * 17 / (17 - y * e.s - z * e.c); return [this.w / 2 + x * f, e.y - (y * e.c - z * e.s) * f, f]; }
     get roll() { return mix(SHUT, LONG, this.open); }
     edge(o) { const was = this.eye; this.look(o); const y = this.see(0, .1, mix(SHUT, LONG, o) + .1)[1]; this.eye = was; return y; }
