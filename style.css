@@ -88,6 +88,7 @@ body.move { height: 100vh; }
 .world { position: relative; aspect-ratio: 1; width: min(100%, 100vh - var(--head) - 168px, 660px); min-width: min(100%, 440px); margin: -14px auto 0; touch-action: pan-y; user-select: none; -webkit-user-select: none;
   --w-paper: #ffffff; --w-side: #eef2fa; --w-shade: #cfd9ee; --w-water: #dbe5f7; --w-ntop: #33458a; --w-nside: #22316a; --w-nink: #dfe7ff; --w-sky: #eff4fe; --w-dusk: #fdeae4; --w-night: #141f4a; --w-half: #a9baf0; --w-htop: #d3ddfa; --w-hside: #b4c3f1; }
 .world > * { position: absolute; inset: 0; width: 100%; height: 100%; }
+.world.still { background: url(world.webp) center / 100% 100% no-repeat; } .world.still > * { visibility: hidden; } .toy.flat > :is(.switch, .knobs) { display: none; }
 .world .over { overflow: visible; pointer-events: none; }
 .sky { overflow: visible; }
 .sky > circle:last-of-type { stroke: var(--ink); stroke-width: 1.5; vector-effect: non-scaling-stroke; }
@@ -151,7 +152,7 @@ svg.pen, .year svg, .shelf svg { display: block; overflow: visible; }
 [aria-expanded="true"] .shut, [aria-expanded="false"] .opened { display: none; }
 .fold { display: grid; grid-template-rows: 0fr; transition: grid-template-rows .38s cubic-bezier(.3,.7,.2,1), visibility .38s; visibility: hidden; }
 .fold > * { overflow: hidden; min-height: 0; }
-[aria-expanded="true"] + .fold { grid-template-rows: 1fr; visibility: visible; }
+[aria-expanded="true"] + .fold { grid-template-rows: 1fr; visibility: inherit; }   /* inherit, so that it stays hidden with its section while the sections move */
 .fold li { padding: 14px 0 0 20px; line-height: 1.45; position: relative; }
 .fold li::before { content: ""; position: absolute; left: 0; top: 21px; width: 10px; height: 1.5px; background: var(--ink); }
 .fold small { display: block; font-size: 15px; color: var(--soft); margin-top: 2px; }
@@ -169,8 +170,8 @@ svg.pen, .year svg, .shelf svg { display: block; overflow: visible; }
 .words h2 { font-size: clamp(30px, 2.9vw, 44px); font-weight: 300; }
 .words { align-self: stretch; } .words p { margin-top: clamp(14px, 1.15vw, 18px); font-weight: 300; font-size: clamp(18px, 1.42vw, 21.5px); line-height: 1.52; max-width: 29em; } body[data-lang="zh"] .words p { line-height: 1.66; }
 /* the words of a topic are about the whole direction; under them stands the paper the example comes from */
-.cite { font-size: 17px; line-height: 1.45; margin-top: 24px; max-width: 36em; } .cite h3 { display: inline; font-size: inherit; font-weight: 600; margin-right: 4px; } .cite small { font-size: 15px; color: var(--soft); white-space: nowrap; margin-right: 14px; }
-.cite .more { font-size: 15px; white-space: nowrap; position: relative; } .cite .more::after { content: ""; position: absolute; inset: -9px -8px; } .cite .more[aria-expanded="true"] { margin-bottom: -3px; }
+.cite { font-size: 17px; line-height: 1.45; margin-top: 24px; max-width: 36em; } .cite h3 { display: inline; font-size: inherit; font-weight: 600; margin-right: 4px; } .cite small { font-size: 15px; color: var(--soft); white-space: nowrap; }
+.cite .more { display: block; width: max-content; margin-top: 10px; font-size: 15px; position: relative; } .cite .more::after { content: ""; position: absolute; inset: -9px -8px; } .cite .more[aria-expanded="true"] { margin-bottom: -3px; }
 #research .fold a { margin-right: 4px; } #research .fold small { display: inline; white-space: nowrap; }
 .words p { text-wrap: pretty; } .example figure { margin-top: clamp(7px, 1.15vw, 17px); }   /* its title stands on the line of the topic's title */
 .topic .switch { flex-wrap: wrap; }
@@ -197,7 +198,7 @@ svg.pen, .year svg, .shelf svg { display: block; overflow: visible; }
 
 /* a real video before and after an edit; the handle runs along the lower edge */
 .spell .whole { display: inline-block; }
-#scene .spell { display: grid; } #scene .spell > span { grid-area: 1 / 1; align-self: end; visibility: hidden; } #scene .spell > .on { visibility: visible; }   /* all four lie on one another, so the film stays where it is */
+#scene .spell { display: grid; } #scene .spell > span { grid-area: 1 / 1; align-self: end; visibility: hidden; } #scene .spell > .on { visibility: inherit; }   /* all four lie on one another, so the film stays where it is */
 .film { position: relative; aspect-ratio: 7 / 4; border: 1.6px solid var(--ink); background: var(--wash); cursor: ew-resize; touch-action: pan-y; user-select: none; -webkit-user-select: none; }
 .film > :not(.cut) { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; } .film video { object-fit: cover; object-position: top; opacity: 0; }
 .net { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; overflow: visible; } .net .new circle { fill: var(--mark); }
@@ -241,7 +242,7 @@ svg.pen, .year svg, .shelf svg { display: block; overflow: visible; }
 .full section + section { border-top: 1px solid var(--hair); padding-top: 28px; }
 .full h2 { font-size: 34px; font-weight: 200; line-height: 1.1; position: sticky; top: calc(var(--slim) + 22px); align-self: start; }
 .full .paper + .paper { margin-top: 20px; }
-.fold.open { grid-template-rows: 1fr; visibility: visible; }
+.fold.open { grid-template-rows: 1fr; visibility: inherit; }
 .paper pre { font: 14px/1.5 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; background: var(--wash); padding: 14px 16px; margin: 12px 0 0; overflow-x: auto; white-space: pre-wrap; overflow-wrap: anywhere; } .copied { font-size: 15px; color: var(--soft); margin-top: 6px; min-height: 1.5em; }
 mark { background: none; color: var(--mark); }
 

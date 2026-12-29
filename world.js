@@ -33,18 +33,27 @@
 
   /* the ring around the world is the sun's path: 0 is sunrise on the left, .25 noon, .5 sunset, .75 midnight */
   window.World = class {
-    constructor(box, { onchange } = {}) {
-      this.box = box; this.onchange = onchange; this.set = { sun: .16, wind: .55, rain: 0 }; this.az = -.16; this.vaz = 0; this.t = 0; this.graph = 0; this.wantGraph = 0;
+    constructor(box, { onchange, onfail } = {}) {
+      this.box = box; this.onchange = onchange; this.onfail = onfail; this.tries = 0; this.set = { sun: .16, wind: .55, rain: 0 }; this.az = -.16; this.vaz = 0; this.t = 0; this.graph = 0; this.wantGraph = 0;
       this.st = { sun: .16, wind: .55, rain: 0, omega: 0, turn: .5, lamp: 0, flag: .55, trees: .55, pond: 0, drift: 0, fall: 0 }; this.hot = false; this.glow = 0;
       const NS = 'http://www.w3.org/2000/svg', el = (t, a, to) => { const e = document.createElementNS(NS, t); for (const k in a) e.setAttribute(k, a[k]); to?.append(e); return e; }; this.el = el;
       box.innerHTML = '<svg class="sky" aria-hidden="true"></svg><canvas class="land"></canvas><svg class="over" aria-hidden="true"></svg>'; [this.sky, this.cv, this.over] = box.children;
-      this.pen = new Pen3D(this.cv, build()); this.live = this.pen.load(new Model(), true);
+      this.stage();
       const d = el('defs', {}, this.sky); d.innerHTML = '<radialGradient id="glow"><stop offset="0"/><stop offset=".4" stop-opacity=".6"/><stop offset="1" stop-opacity="0"/></radialGradient><clipPath id="dome"><circle r="100"/></clipPath>';
       this.dome = el('circle', { r: 100 }, this.sky); const inside = el('g', { 'clip-path': 'url(#dome)' }, this.sky); this.halo = el('circle', { r: 62, fill: 'url(#glow)' }, inside); this.stars = el('g', { fill: '#fff' }, inside); let s = 7; const rnd = () => (s = (s * 16807) % 2147483647) / 2147483647; for (let i = 0; i < 70; i++) { const a = rnd() * 2 * PI, r = Math.sqrt(rnd()) * 97; el('circle', { cx: (cos(a) * r).toFixed(1), cy: (sin(a) * r).toFixed(1), r: (.18 + rnd() * .42).toFixed(2) }, this.stars); }
       this.ring = el('circle', { r: 100, fill: 'none' }, this.sky); this.moon = el('g', { class: 'moon' }, this.sky); el('circle', { r: 4.6 }, this.moon); el('path', { d: 'M-1.9-1.9a1.1 1.1 0 1 0 .01 0M1.5 1.6a.8 .8 0 1 0 .01 0M1.3-2.3a.5 .5 0 1 0 .01 0' }, this.moon); this.orb = el('g', { class: 'orb' }, this.sky); el('circle', { r: 5.6 }, this.orb); this.rays = el('path', { d: [...Array(12).keys()].map(i => { const a = i * PI / 6; return `M${cos(a) * 7.8} ${sin(a) * 7.8}L${cos(a) * 10} ${sin(a) * 10}`; }).join('') }, this.orb);
       this.look(); this.measure(); new ResizeObserver(() => this.measure()).observe(box);
       this.seen = true; new IntersectionObserver(e => { this.seen = e[0].isIntersecting; this.wake(); }).observe(box); document.addEventListener('visibilitychange', () => this.wake());
       this.hands(); if (this.w) { this.step(0); this.draw(); } this.wake();
+    }
+    /* A browser may take the 3D context back, for instance when many tabs hold one. A still picture stands in, and a fresh canvas takes over while the world is on screen. */
+    stage() {
+      const cv = document.createElement('canvas'); cv.className = 'land'; this.pen = new Pen3D(cv, build()); this.live = this.pen.load(new Model(), true); this.cv.replaceWith(cv); this.cv = cv;
+      cv.addEventListener('webglcontextlost', () => { this.lost = true; this.box.classList.add('still'); this.wake(); });
+    }
+    back() {
+      if (this.timer || this.dead) return;
+      this.timer = setTimeout(() => { this.timer = 0; if (!this.seen || document.hidden) return; try { if (++this.tries > 6) throw new Error('the 3D context keeps going away'); this.stage(); this.lost = false; this.box.classList.remove('still'); this.wake(); } catch (e) { this.dead = true; this.onfail?.(); } }, 300);
     }
     look() {
       const c = getComputedStyle(this.box), g = n => { const v = c.getPropertyValue(n).trim().replace('#', ''); return [0, 2, 4].map(i => parseInt(v.slice(i, i + 2), 16) / 255); }; this.c = { cPaper: g('--w-paper'), cSide: g('--w-side'), cShade: g('--w-shade'), cWater: g('--w-water'), nTop: g('--w-ntop'), nSide: g('--w-nside'), cMark: g('--tint') }; this.ink = [g('--ink'), g('--w-nink')]; this.air = ['--w-sky', '--w-dusk', '--w-night', '--w-half'].map(g); this.half = ['--w-htop', '--w-hside'].map(g);
@@ -59,7 +68,7 @@
     }
     toSun([x, y]) { this.rise = false; this.change('sun', ((atan2(-y, -x) / (2 * PI)) % 1 + 1) % 1); }
     change(k, v) { const o = this.set[k]; this.set[k] = v; if (!this.sent || this.sent !== k || performance.now() - this.when > 1500 || abs(o - v) > .3) { this.sent = k; this.when = performance.now(); this.send(k); } this.wake(); this.onchange?.(this, k); }
-    wake() { if (this.raf || !this.seen || document.hidden || !this.w) return; let last = performance.now(); const f = t => { this.raf = 0; const dt = min(.05, (t - last) / 1000); last = t; const live = this.step(dt); this.draw(); if (live && this.seen && !document.hidden) this.raf = requestAnimationFrame(f); }; this.raf = requestAnimationFrame(f); }
+    wake() { if (this.raf || !this.seen || document.hidden || !this.w) return; if (this.lost) return this.back(); let last = performance.now(); const f = t => { this.raf = 0; const dt = min(.05, (t - last) / 1000); last = t; if (this.lost) return this.back(); const live = this.step(dt); this.draw(); if (live && this.seen && !document.hidden) this.raf = requestAnimationFrame(f); }; this.raf = requestAnimationFrame(f); }
     step(dt) {
       const s = this.st, w = this.set, near = (k, to, r) => { const d = to - s[k]; s[k] += d * (this.calm ? 1 : 1 - exp(-dt * r)); return abs(d) > .002; }; let go = false; this.t += this.calm ? 0 : dt;
       let d = w.sun - s.sun; d -= Math.round(d); s.sun = ((s.sun + d * (this.calm ? 1 : 1 - exp(-dt * (this.rise ? 1.7 : 14)))) % 1 + 1) % 1; if (abs(d) > .0005) go = true;

@@ -1,4 +1,4 @@
-/* Research: puts the three figures into the page. The paper behind an example is named above it, and the button after it unfolds the other papers of the topic. */
+/* Research: puts the three figures into the page. The paper behind an example is named under the words of its topic, and the button below it unfolds the other papers. */
 (function () {
   'use strict';
   const { $, $$, find } = window.Kit;

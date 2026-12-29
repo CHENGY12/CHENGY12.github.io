@@ -4,8 +4,9 @@
   const { $, $$, bi, calm, MONTH } = window.Kit;
   const { papers, news } = window.SITE, box = $('#world'), toy = $('#toy');
   const WORDS = { en: { sun: 'Sun', wind: 'Wind', rain: 'Rain', mill: 'Windmill', flag: 'Flag', trees: 'Trees', lamp: 'Lamp', pond: 'Pond', shade: 'Shadows' }, zh: { sun: '太阳', wind: '风', rain: '雨', mill: '风车', flag: '旗子', trees: '树', lamp: '路灯', pond: '池塘', shade: '影子' } };
-  let w = null; try { w = window.world = new window.World(box, { onchange: (w, k) => $('#k-' + k).value = w.set[k] }); } catch (e) { toy.classList.add('flat'); box.innerHTML = '<img src="world.webp" alt="">'; }
-  if (!w) { $('#layer').hidden = $('#knobs').hidden = true; } else {
+  const flat = () => { toy.classList.add('flat'); box.innerHTML = '<img src="world.webp" alt="">'; };   /* no 3D here: the picture alone, without the controls */
+  let w = null; try { w = window.world = new window.World(box, { onchange: (w, k) => $('#k-' + k).value = w.set[k], onfail: flat }); } catch (e) { flat(); }
+  if (w) {
     w.calm = calm.matches; const knob = { sun: $('#k-sun'), wind: $('#k-wind'), rain: $('#k-rain') };
     for (const k in knob) { knob[k].value = w.set[k]; knob[k].addEventListener('input', () => w.change(k, +knob[k].value)); }
     $$('#layer button').forEach(b => b.addEventListener('click', () => { w.wantGraph = +b.dataset.graph; $$('#layer button').forEach(x => x.setAttribute('aria-pressed', x === b)); w.wake(); }));
