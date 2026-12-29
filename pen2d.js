@@ -26,7 +26,8 @@
     load(model) { const s = {}; this.sets.push(s); this.fill(s, model); return s; }
     fill(s, model) { s.tri = Float32Array.from(model.tri); s.edge = Float32Array.from(model.edge); s.nt = s.tri.length / 8; s.ne = s.edge.length / 15; }
     part(i, m) { this.M.set(m, i * 16); }
-    get rest() { return this.cost > 10 ? max(30, this.cost * 2) : 14; }                       // the least time between two pictures, in ms
+    /* the least time between two pictures, in ms: every frame while a hand is on it, otherwise at most half of the time goes into drawing */
+    rest(hand) { return this.cost * (hand ? this.cost > 14 ? 1.5 : 0 : 2) + (hand ? 0 : max(0, 11.5 - this.cost * 2)); }
     see(p) { const q = M4.at(this.cam, p); return [q[0], -q[1], q[2]]; }
     /* all triangles through one view: for the picture those that face it, for the shadows (seen with y up) those that face away from the sun; sheets (6) always */
     pass(view, sx, sy, ox, oy, Z, ids, W, H) {
